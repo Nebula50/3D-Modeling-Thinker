@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "autodesk-fusion": {
+      "type": "streamable-http",
+      "url": "http://127.0.0.1:27182/mcp",
+      "headers": {}
+    }
+  }
+}

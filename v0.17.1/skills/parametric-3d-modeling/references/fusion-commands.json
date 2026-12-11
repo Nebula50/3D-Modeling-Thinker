@@ -1,0 +1,2010 @@
+[
+  {
+    "group": "Navigation and selection",
+    "name": "Orbit",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Pan",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Zoom",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Fit",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Zoom Window",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Look At",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "ViewCube",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Perspective",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Orthographic",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Visual Style",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Viewports",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Window Selection",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Freeform Selection",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Paint Selection",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Selection Filters",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Selection Sets",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Model Toolbox",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Marking Menu",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Toggle Visibility",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Browser",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Data Panel",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Undo",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Navigation and selection",
+    "name": "Redo",
+    "where": "Canvas / Navigation Bar / Select",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Create Sketch",
+    "where": "Design / Sketch / Browser, depending on context",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Edit Sketch",
+    "where": "Design / Sketch / Browser, depending on context",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Finish Sketch",
+    "where": "Design / Sketch / Browser, depending on context",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Redefine Sketch Plane",
+    "where": "Design / Sketch / Browser, depending on context",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "3D Sketch",
+    "where": "Design / Sketch / Browser, depending on context",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Line",
+    "where": "Design > Sketch > Create",
+    "route": "Plugin workflow",
+    "note": "Closed polygon edge in a supported solid profile"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "2-Point Rectangle",
+    "where": "Design > Sketch > Create",
+    "route": "Plugin workflow",
+    "note": "Centered rectangular solid profile"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "3-Point Rectangle",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Center Rectangle",
+    "where": "Design > Sketch > Create",
+    "route": "Plugin workflow",
+    "note": "Centered rectangular solid profile"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Center Diameter Circle",
+    "where": "Design > Sketch > Create",
+    "route": "Plugin workflow",
+    "note": "Diameter-defined circular solid profile"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "2-Point Circle",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "3-Point Circle",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "2-Tangent Circle",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "3-Tangent Circle",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "3-Point Arc",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Center Point Arc",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Tangent Arc",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Ellipse",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Inscribed Polygon",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Circumscribed Polygon",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Edge Polygon",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Center to Center Slot",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Overall Slot",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Center Point Slot",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "3 Point Arc Slot",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Center Point Arc Slot",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Fit Point Spline",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Control Point Spline",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Conic Curve",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Point",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Text",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Explode Text",
+    "where": "Design / Sketch / Browser, depending on context",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Normal / Construction",
+    "where": "Design / Sketch / Browser, depending on context",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Centerline",
+    "where": "Design / Sketch / Browser, depending on context",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Sketch Dimension",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Mirror",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Rectangular Pattern",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Create",
+    "name": "Circular Pattern",
+    "where": "Design > Sketch > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Modify",
+    "name": "Trim",
+    "where": "Design > Sketch > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Modify",
+    "name": "Extend",
+    "where": "Design > Sketch > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Modify",
+    "name": "Break",
+    "where": "Design > Sketch > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Modify",
+    "name": "Offset",
+    "where": "Design > Sketch > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Modify",
+    "name": "Sketch Scale",
+    "where": "Design > Sketch > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Modify",
+    "name": "Move/Copy",
+    "where": "Design > Sketch > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Modify",
+    "name": "Fillet",
+    "where": "Design > Sketch > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Modify",
+    "name": "Equal Distance Chamfer",
+    "where": "Design > Sketch > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Modify",
+    "name": "Distance And Angle Chamfer",
+    "where": "Design > Sketch > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Modify",
+    "name": "Two Distance Chamfer",
+    "where": "Design > Sketch > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Modify",
+    "name": "Blend Curve",
+    "where": "Design > Sketch > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Project / Include",
+    "name": "Project",
+    "where": "Design > Sketch > Create > Project/Include",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Project / Include",
+    "name": "Intersect",
+    "where": "Design > Sketch > Create > Project/Include",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Project / Include",
+    "name": "Include 3D Geometry",
+    "where": "Design > Sketch > Create > Project/Include",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Project / Include",
+    "name": "Project To Surface",
+    "where": "Design > Sketch > Create > Project/Include",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Project / Include",
+    "name": "Intersection Curve",
+    "where": "Design > Sketch > Create > Project/Include",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Project / Include",
+    "name": "Isoparametric Curve",
+    "where": "Design > Sketch > Create > Project/Include",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Constraints",
+    "name": "Horizontal/Vertical",
+    "where": "Design > Sketch > Constraints",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Constraints",
+    "name": "Coincident",
+    "where": "Design > Sketch > Constraints",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Constraints",
+    "name": "Tangent",
+    "where": "Design > Sketch > Constraints",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Constraints",
+    "name": "Equal",
+    "where": "Design > Sketch > Constraints",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Constraints",
+    "name": "Parallel",
+    "where": "Design > Sketch > Constraints",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Constraints",
+    "name": "Perpendicular",
+    "where": "Design > Sketch > Constraints",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Constraints",
+    "name": "Fix/UnFix",
+    "where": "Design > Sketch > Constraints",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Constraints",
+    "name": "Midpoint",
+    "where": "Design > Sketch > Constraints",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Constraints",
+    "name": "Concentric",
+    "where": "Design > Sketch > Constraints",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Constraints",
+    "name": "Collinear",
+    "where": "Design > Sketch > Constraints",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Constraints",
+    "name": "Symmetry",
+    "where": "Design > Sketch > Constraints",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sketch Constraints",
+    "name": "Curvature",
+    "where": "Design > Sketch > Constraints",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Extrude",
+    "where": "Design > Solid > Create",
+    "route": "CadQuery job",
+    "operation": "extrude"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Thin Extrude",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Revolve",
+    "where": "Design > Solid > Create",
+    "route": "CadQuery job",
+    "operation": "revolve"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Sweep",
+    "where": "Design > Solid > Create",
+    "route": "CadQuery job",
+    "operation": "sweep"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Loft",
+    "where": "Design > Solid > Create",
+    "route": "CadQuery job",
+    "operation": "loft"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Rib",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Web",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Emboss",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Boss",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Snap Fit",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Lip",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Rest",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Box",
+    "where": "Design > Solid > Create",
+    "route": "CadQuery job",
+    "operation": "box"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Cylinder",
+    "where": "Design > Solid > Create",
+    "route": "CadQuery job",
+    "operation": "cylinder"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Sphere",
+    "where": "Design > Solid > Create",
+    "route": "CadQuery job",
+    "operation": "sphere"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Torus",
+    "where": "Design > Solid > Create",
+    "route": "CadQuery job",
+    "operation": "torus"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Coil",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Pipe",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Hole",
+    "where": "Design > Solid > Create",
+    "route": "CadQuery job",
+    "operation": "hole"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Thread",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Mirror",
+    "where": "Design > Solid > Create",
+    "route": "CadQuery job",
+    "operation": "mirror"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Rectangular Pattern",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Circular Pattern",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Pattern on Path",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Geometric Pattern",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Boundary Fill",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Create",
+    "name": "Thicken",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Press Pull",
+    "where": "Design > Solid > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Fillet",
+    "where": "Design > Solid > Modify",
+    "route": "CadQuery job",
+    "operation": "fillet"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Rule Fillet",
+    "where": "Design > Solid > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Full Round Fillet",
+    "where": "Design > Solid > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Chamfer",
+    "where": "Design > Solid > Modify",
+    "route": "CadQuery job",
+    "operation": "chamfer"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Shell",
+    "where": "Design > Solid > Modify",
+    "route": "CadQuery job",
+    "operation": "shell"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Draft",
+    "where": "Design > Solid > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Scale",
+    "where": "Design > Solid > Modify",
+    "route": "CadQuery job",
+    "operation": "scale"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Combine",
+    "where": "Design > Solid > Modify",
+    "route": "CadQuery job",
+    "operation": "combine"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Offset Face",
+    "where": "Design > Solid > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Replace Face",
+    "where": "Design > Solid > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Split Face",
+    "where": "Design > Solid > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Split Body",
+    "where": "Design > Solid > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Silhouette Split",
+    "where": "Design > Solid > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Move/Copy",
+    "where": "Design > Solid > Modify",
+    "route": "CadQuery job",
+    "operation": "move_copy"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Align",
+    "where": "Design > Solid > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Delete",
+    "where": "Design > Solid > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Solid Modify",
+    "name": "Remove",
+    "where": "Browser context menu",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Create",
+    "name": "Patch",
+    "where": "Design > Surface > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Create",
+    "name": "Extrude",
+    "where": "Design > Surface > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Create",
+    "name": "Revolve",
+    "where": "Design > Surface > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Create",
+    "name": "Sweep",
+    "where": "Design > Surface > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Create",
+    "name": "Loft",
+    "where": "Design > Surface > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Create",
+    "name": "Ruled",
+    "where": "Design > Surface > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Create",
+    "name": "Offset",
+    "where": "Design > Surface > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Press Pull",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Trim",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Untrim",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Extend",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Stitch",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Unstitch",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Merge",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Reverse Normal",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Fillet",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Chamfer",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Scale",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Split Face",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Surface Modify",
+    "name": "Split Body",
+    "where": "Design > Surface > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Create",
+    "name": "Create Form",
+    "where": "Design > Solid > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Create",
+    "name": "Box",
+    "where": "Design > Form > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Create",
+    "name": "Plane",
+    "where": "Design > Form > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Create",
+    "name": "Cylinder",
+    "where": "Design > Form > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Create",
+    "name": "Sphere",
+    "where": "Design > Form > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Create",
+    "name": "Torus",
+    "where": "Design > Form > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Create",
+    "name": "Quadball",
+    "where": "Design > Form > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Create",
+    "name": "Pipe",
+    "where": "Design > Form > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Create",
+    "name": "Face",
+    "where": "Design > Form > Create",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Edit Form",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Edit By Curve",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Insert Edge",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Subdivide",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Insert Point",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Merge Edge",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Bridge",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Fill Hole",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Erase and Fill",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Weld Vertices",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "UnWeld Edges",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Crease",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "UnCrease",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Bevel Edge",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Slide Edge",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Smooth",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Cylindrify",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Pull",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Flatten",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Straighten",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Match",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Interpolate",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Thicken",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Freeze",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Unfreeze",
+    "where": "Design > Form > Modify",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Form Modify",
+    "name": "Finish Form",
+    "where": "Form contextual toolbar",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Create / Prepare",
+    "name": "Insert Mesh",
+    "where": "Design > Mesh > Create / Prepare",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Create / Prepare",
+    "name": "Tessellate",
+    "where": "Design > Mesh > Create / Prepare",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Create / Prepare",
+    "name": "Create Mesh Section Sketch",
+    "where": "Design > Mesh > Create / Prepare",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Create / Prepare",
+    "name": "Fit Curves To Mesh Section",
+    "where": "Design > Mesh > Create / Prepare",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Create / Prepare",
+    "name": "Repair",
+    "where": "Design > Mesh > Create / Prepare",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Create / Prepare",
+    "name": "Generate Face Groups",
+    "where": "Design > Mesh > Create / Prepare",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Create / Prepare",
+    "name": "Create Face Group",
+    "where": "Design > Mesh > Create / Prepare",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Create / Prepare",
+    "name": "Combine Face Groups",
+    "where": "Design > Mesh > Create / Prepare",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Direct Edit",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Remesh",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Reduce",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Plane Cut",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Shell",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Combine",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Smooth",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Reverse Normal",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Erase And Fill",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Mesh Align",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Texture Extrude",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Separate",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Move/Copy",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Scale Mesh",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Convert Mesh",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Mesh Modify / Export",
+    "name": "Save As Mesh",
+    "where": "Design > Mesh > Modify / Export",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "User Coordinate System",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Offset Plane",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Plane At Angle",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Tangent Plane",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Midplane",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Plane Through Two Edges",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Plane Through Three Points",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Perpendicular Plane",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Plane Along Path",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Axis Through Cylinder/Cone/Torus",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Axis Through Two Planes",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Axis Through Two Points",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Axis Through Edge",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Axis Perpendicular To Face",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Point At Vertex",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Point Through Two Edges",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Point Through Three Planes",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Point At Center Of Circle/Sphere/Torus",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Point At Edge And Plane",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Construct",
+    "name": "Point Along Path",
+    "where": "Design > Construct",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Measure",
+    "where": "Design > Inspect",
+    "route": "Plugin workflow",
+    "note": "STEP bounds and volume; specific dimensions require feature checks"
+  },
+  {
+    "group": "Inspect",
+    "name": "Section Analysis",
+    "where": "Design > Inspect",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Interference",
+    "where": "Design > Inspect",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Center of Mass",
+    "where": "Design > Inspect",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Zebra Analysis",
+    "where": "Design > Inspect",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Curvature Comb Analysis",
+    "where": "Design > Inspect",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Curvature Map Analysis",
+    "where": "Design > Inspect",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Isocurve Analysis",
+    "where": "Design > Inspect",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Environment Map Analysis",
+    "where": "Design > Inspect",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Draft Analysis",
+    "where": "Design > Inspect",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Accessibility Analysis",
+    "where": "Design > Inspect",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Minimum Radius Analysis",
+    "where": "Design > Inspect",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Fastener Stack Analysis",
+    "where": "Design > Inspect",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Inspect",
+    "name": "Design Advice",
+    "where": "Plastic design workflow",
+    "route": "Plugin workflow",
+    "note": "FDM geometry and overhang checks"
+  },
+  {
+    "group": "Insert",
+    "name": "Canvas",
+    "where": "Design > Insert",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Insert",
+    "name": "Insert SVG",
+    "where": "Design > Insert",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Insert",
+    "name": "Insert DXF",
+    "where": "Design > Insert",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Insert",
+    "name": "Decal",
+    "where": "Design > Insert",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Insert",
+    "name": "Insert Component",
+    "where": "Design > Insert",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Insert",
+    "name": "Insert Derive",
+    "where": "Design > Insert",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Insert",
+    "name": "Insert Fastener",
+    "where": "Design > Insert",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Parameters and history",
+    "name": "Parametric Modeling Mode",
+    "where": "Parameters and history",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Parameters and history",
+    "name": "Direct Modeling Mode",
+    "where": "Parameters and history",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Parameters and history",
+    "name": "Create Base Feature",
+    "where": "Parameters and history",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Parameters and history",
+    "name": "Timeline",
+    "where": "Parameters and history",
+    "route": "Plugin workflow",
+    "note": "Ordered model stages and checkpoint images"
+  },
+  {
+    "group": "Parameters and history",
+    "name": "Edit Feature",
+    "where": "Parameters and history",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Parameters and history",
+    "name": "Suppress Features",
+    "where": "Parameters and history",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Parameters and history",
+    "name": "Change Parameters",
+    "where": "Parameters and history",
+    "route": "Plugin workflow",
+    "note": "Named JSON parameters and rebuild"
+  },
+  {
+    "group": "Parameters and history",
+    "name": "Compute All",
+    "where": "Parameters and history",
+    "route": "Plugin workflow",
+    "note": "Rebuild the JSON job"
+  },
+  {
+    "group": "Parameters and history",
+    "name": "Configuration Table",
+    "where": "Parameters and history",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Joint",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "As-Built Joint",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Joint Origin",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Constrain Components",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Rigid Group",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Motion Link",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Motion Limits",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Drive Joints",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Rigid",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Revolute",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Slider",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Cylindrical",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Pin-Slot",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Planar",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Assembly",
+    "name": "Ball",
+    "where": "Design > Assemble",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Materials",
+    "name": "Physical Material",
+    "where": "Materials",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Materials",
+    "name": "Appearance",
+    "where": "Materials",
+    "route": "Plugin workflow",
+    "note": "Uniform or multicolor 3MF and named regions"
+  },
+  {
+    "group": "Materials",
+    "name": "Display Component Colors",
+    "where": "Materials",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Sheet Metal Rules",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Convert to Sheet Metal",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Base Flange",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Edge Flange",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Contour Flange",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Lofted Flange",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Hem",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Fold",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Join by Bend",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Rip",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Unfold",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Refold",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Flat Pattern",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Sheet Metal",
+    "name": "Export Flat Pattern as DXF",
+    "where": "Design > Sheet Metal",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Drawing",
+    "name": "Base View",
+    "where": "Drawing",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Drawing",
+    "name": "Projected View",
+    "where": "Drawing",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Drawing",
+    "name": "Section View",
+    "where": "Drawing",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Drawing",
+    "name": "Detail View",
+    "where": "Drawing",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Drawing",
+    "name": "Dimension",
+    "where": "Drawing",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Drawing",
+    "name": "Parts List",
+    "where": "Drawing",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Drawing",
+    "name": "Balloon",
+    "where": "Drawing",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Render",
+    "name": "Scene Settings",
+    "where": "Render",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Render",
+    "name": "In-canvas Render",
+    "where": "Render",
+    "route": "Plugin workflow",
+    "note": "Checkpoint PNG renderer"
+  },
+  {
+    "group": "Render",
+    "name": "Render",
+    "where": "Render",
+    "route": "Plugin workflow",
+    "note": "Checkpoint PNG renderer"
+  },
+  {
+    "group": "Animation",
+    "name": "Transform Components",
+    "where": "Animation",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Animation",
+    "name": "Auto Explode",
+    "where": "Animation",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Animation",
+    "name": "Manual Explode",
+    "where": "Animation",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Animation",
+    "name": "Publish Video",
+    "where": "Animation",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Simulation",
+    "name": "Static Stress",
+    "where": "Simulation",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Simulation",
+    "name": "Modal Frequencies",
+    "where": "Simulation",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Simulation",
+    "name": "Structural Buckling",
+    "where": "Simulation",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Simulation",
+    "name": "Thermal",
+    "where": "Simulation",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Simulation",
+    "name": "Thermal Stress",
+    "where": "Simulation",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Simulation",
+    "name": "Plastic Injection Molding",
+    "where": "Simulation",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Generative Design",
+    "name": "Preserve Geometry",
+    "where": "Generative Design",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Generative Design",
+    "name": "Obstacle Geometry",
+    "where": "Generative Design",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Generative Design",
+    "name": "Generate Outcomes",
+    "where": "Generative Design",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Manufacture",
+    "name": "Setup",
+    "where": "Manufacture",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Manufacture",
+    "name": "Tool Library",
+    "where": "Manufacture",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Manufacture",
+    "name": "Generate Toolpath",
+    "where": "Manufacture",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Manufacture",
+    "name": "Simulate",
+    "where": "Manufacture",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Manufacture",
+    "name": "Post Process",
+    "where": "Manufacture",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Manufacture",
+    "name": "Additive Setup",
+    "where": "Manufacture",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Electronics",
+    "name": "Schematic",
+    "where": "Electronics",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Electronics",
+    "name": "PCB",
+    "where": "Electronics",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Electronics",
+    "name": "ERC",
+    "where": "Electronics",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Electronics",
+    "name": "DRC",
+    "where": "Electronics",
+    "route": "Fusion workflow"
+  },
+  {
+    "group": "Electronics",
+    "name": "PCB 3D View",
+    "where": "Electronics",
+    "route": "Fusion workflow"
+  }
+]
