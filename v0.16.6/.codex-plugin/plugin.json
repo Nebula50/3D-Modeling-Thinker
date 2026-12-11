@@ -1,0 +1,28 @@
+{
+  "requires_local_executor": true,
+  "interface": {
+    "category": "Developer Tools",
+    "composerIcon": "./assets/cube.svg",
+    "defaultPrompt": [
+      "Urob 3D model",
+      "Chcem 3D model",
+      "Vytvor 3D model"
+    ],
+    "developerName": "Radovan Muller",
+    "displayName": "3D Modeling Thinker",
+    "logo": "./assets/cube.svg",
+    "longDescription": "Modeluje a kontroluje parametrick\u00e9 3D modely. Z referen\u010dn\u00fdch fotografi\u00ed rekon\u0161truuje alebo lok\u00e1lne upravuje geometriu a meria odch\u00fdlky. Podporuje export 3MF a n\u00e1h\u013ead z exportovan\u00e9ho modelu. V podporovanej lok\u00e1lnej desktopovej rel\u00e1cii umo\u017e\u0148uje nat\u00edvne modelovanie v Autodesk Fusion cez jeho MCP server.",
+    "shortDescription": "Parametrick\u00e9 3D modelovanie",
+    "capabilities": []
+  },
+  "name": "3d-modeling-thinker",
+  "version": "0.16.6",
+  "description": "Design, verify, and export parametric 3D models. Reconstruct or locally refine geometry from calibrated reference photos and report geometric uncertainty. Use native Autodesk Fusion MCP in supported local desktop sessions.",
+  "author": {
+    "name": "Radovan Muller",
+    "email": "mthy4dx6yw@privaterelay.appleid.com"
+  },
+  "keywords": [],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}

@@ -35,7 +35,9 @@ The user provides reference photographs, approximate dimensions and specific req
 
 ## Project status
 
-Current version: 0.15.0
+Current version: 0.16.6
+
+Downloads: [ZIP](./3d-modeling-thinker-0.16.6.zip) | [TAR.GZ](./3d-modeling-thinker-0.16.6.tar.gz) | [Source files](./v0.16.6/)
 
 The project is under active development. Generated models should be verified before manufacturing or printing.
 
