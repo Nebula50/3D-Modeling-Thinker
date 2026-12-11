@@ -35,9 +35,13 @@ The user provides reference photographs, approximate dimensions and specific req
 
 ## Project status
 
-Current version: 0.16.6
+Current version: 0.17.1
 
-Downloads: [ZIP](./3d-modeling-thinker-0.16.6.zip) | [TAR.GZ](./3d-modeling-thinker-0.16.6.tar.gz) | [Source files](./v0.16.6/)
+Downloads: [ZIP](./3d-modeling-thinker-0.17.1.zip) | [TAR.GZ](./3d-modeling-thinker-0.17.1.tar.gz) | [Source files](./v0.17.1/)
+
+Previous version: [0.16.6](./v0.16.6/) · [ZIP](./3d-modeling-thinker-0.16.6.zip) · [TAR.GZ](./3d-modeling-thinker-0.16.6.tar.gz)
+
+See the [0.17.1 changelog](./v0.17.1/CHANGES-0.17.1.md). Real SAM2 and Depth Anything V2 installation and inference remain unverified in the build environment.
 
 The project is under active development. Generated models should be verified before manufacturing or printing.
 
