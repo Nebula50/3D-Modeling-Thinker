@@ -4,3 +4,4 @@
 *.onnx_data binary
 *.zip binary
 *.tar.gz binary
+*.whl binary
