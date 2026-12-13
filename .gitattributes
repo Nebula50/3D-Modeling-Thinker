@@ -1,0 +1,6 @@
+*.pdf binary
+*.png binary
+*.onnx binary
+*.onnx_data binary
+*.zip binary
+*.tar.gz binary
