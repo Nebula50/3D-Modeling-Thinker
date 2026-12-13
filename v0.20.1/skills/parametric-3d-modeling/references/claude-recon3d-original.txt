@@ -1,0 +1,365 @@
+========== render.py ==========
+"""Software triangle rasteriser (NumPy only) with exact z-buffer.
+
+Why not rely on Blender/OpenGL: previews and error maps must work in a locked-down
+sandbox. This renderer produces, for any Mesh + Camera:
+
+    depth     camera-space z per pixel (inf = background)
+    face_id   index of the visible triangle (-1 = background)
+    bary      perspective-correct barycentric weights of the visible point
+    rgb       shaded image (optional)
+
+Everything the differentiable renderer and the error mapper need (which face is
+visible, where inside it, at what depth) comes from these buffers, so previews,
+metrics and optimisation use *one* consistent image-formation model.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass, field
+
+import numpy as np
+
+from . import util
+from .camera import Camera, fit_camera
+from .mesh import Mesh
+
+
+@dataclass
+class RenderBuffers:
+    camera: Camera
+    depth: np.ndarray
+    face_id: np.ndarray
+    bary: np.ndarray
+    rgb: np.ndarray | None = None
+    n_dropped: int = 0  # triangles discarded by near-plane handling
+    meta: dict = field(default_factory=dict)
+
+    @property
+    def mask(self):
+        return self.face_id >= 0
+
+    @property
+    def shape(self):
+        return self.depth.shape
+
+    def boundary(self):
+        """Mask pixels that touch background (4-neighbourhood)."""
+        m = self.mask
+        p = np.pad(m, 1, constant_values=False)
+        inner = p[1:-1, 1:-1] & p[:-2, 1:-1] & p[2:, 1:-1] & p[1:-1, :-2] & p[1:-1, 2:]
+        return m & ~inner
+
+    def points(self):
+        """World position of every covered pixel, (H,W,3) with NaN on background."""
+        H, W = self.depth.shape
+        v, u = np.mgrid[0:H, 0:W]
+        pts = self.camera.unproject(u + 0.5, v + 0.5, np.where(self.mask, self.depth, 0.0))
+        pts[~self.mask] = np.nan
+        return pts
+
+
+# ---------------------------------------------------------------------------
+# Rasterisation
+# ---------------------------------------------------------------------------
+
+def _classes(extent):
+    e = np.maximum(extent, 1)
+    return (2 ** np.ceil(np.log2(e))).astype(np.int64)
+
+
+def rasterize(mesh: Mesh, cam: Camera, near=1e-6, cull_back=False, face_subset=None,
+              max_candidates=1_500_000) -> RenderBuffers:
+    W, H = cam.size
+    zbuf = np.full(H * W, np.inf)
+    idbuf = np.full(H * W, -1, np.int64)
+    if mesh.n_faces == 0:
+        return RenderBuffers(cam, zbuf.reshape(H, W).astype(np.float32), idbuf.reshape(H, W).astype(np.int32),
+                             np.zeros((H, W, 3), np.float32))
+    Xc = cam.to_cam(mesh.v)
+    uv, z = cam.project_cam(Xc)
+    F = mesh.f
+    fz = z[F]
+    fuv = uv[F]
+    ok = np.all(fz > near, axis=1)
+    n_dropped = int((~ok).sum())
+    if face_subset is not None:
+        sub = np.zeros(len(F), bool)
+        sub[np.asarray(face_subset)] = True
+        ok &= sub
+    p0, p1, p2 = fuv[:, 0], fuv[:, 1], fuv[:, 2]
+    area2 = (p1[:, 0] - p0[:, 0]) * (p2[:, 1] - p0[:, 1]) - (p1[:, 1] - p0[:, 1]) * (p2[:, 0] - p0[:, 0])
+    ok &= np.abs(area2) > 1e-12
+
+
+========== camera.py ==========
+"""Pinhole / orthographic camera model (OpenCV convention).
+
+Camera frame: x right, y down, z forward (depth). World frame: right-handed, Z up.
+``x_cam = R @ X_world + t``; pixel ``u = fx*x/z + cx`` (perspective) or
+``u = s*x + cx`` (orthographic, ``K[0,0] = s`` pixels per world unit).
+Pixel (0,0) is the *corner* of the top-left pixel, so pixel centres are at +0.5.
+"""
+from __future__ import annotations
+
+import numpy as np
+
+
+def rodrigues(rvec):
+    r = np.asarray(rvec, float).reshape(3)
+    th = np.linalg.norm(r)
+    if th < 1e-12:
+        return np.eye(3)
+    k = r / th
+    K = np.array([[0, -k[2], k[1]], [k[2], 0, -k[0]], [-k[1], k[0], 0]])
+    return np.eye(3) + np.sin(th) * K + (1 - np.cos(th)) * (K @ K)
+
+
+def rotation_to_rvec(R):
+    R = np.asarray(R, float)
+    c = np.clip((np.trace(R) - 1) / 2, -1, 1)
+    th = np.arccos(c)
+    if th < 1e-12:
+        return np.zeros(3)
+    if abs(th - np.pi) < 1e-6:
+        w, v = np.linalg.eigh((R + np.eye(3)) / 2)
+        k = v[:, -1]
+        return k * th
+    k = np.array([R[2, 1] - R[1, 2], R[0, 2] - R[2, 0], R[1, 0] - R[0, 1]]) / (2 * np.sin(th))
+    return k * th
+
+
+class Camera:
+    def __init__(self, K, R=None, t=None, size=(640, 480), ortho=False, name="cam", dist=None):
+        self.K = np.asarray(K, float).reshape(3, 3).copy()
+        self.R = np.eye(3) if R is None else np.asarray(R, float).reshape(3, 3).copy()
+        self.t = np.zeros(3) if t is None else np.asarray(t, float).reshape(3).copy()
+        self.size = (int(size[0]), int(size[1]))  # (W, H)
+        self.ortho = bool(ortho)
+        self.name = name
+        self.dist = None if dist is None else np.asarray(dist, float).ravel()
+
+    # ---- construction --------------------------------------------------
+    @staticmethod
+    def look_at(eye, target, up=(0, 0, 1), fov_deg=40.0, size=(640, 480), focal_px=None, ortho_scale=None,
+                name="cam"):
+        eye, target = np.asarray(eye, float), np.asarray(target, float)
+        f = target - eye
+        f = f / np.linalg.norm(f)
+        up = np.asarray(up, float)
+        if abs(np.dot(f, up / np.linalg.norm(up))) > 0.999:
+            up = np.array([0.0, 1.0, 0.0]) if abs(f[1]) < 0.9 else np.array([1.0, 0.0, 0.0])
+        right = np.cross(f, up)
+        right /= np.linalg.norm(right)
+        down = np.cross(f, right)
+        R = np.stack([right, down, f])
+        t = -R @ eye
+        W, H = size
+        if ortho_scale is not None:
+            K = np.array([[ortho_scale, 0, W / 2], [0, ortho_scale, H / 2], [0, 0, 1.0]])
+            return Camera(K, R, t, size, ortho=True, name=name)
+        if focal_px is None:
+            focal_px = 0.5 * H / np.tan(np.radians(fov_deg) / 2)
+        K = np.array([[focal_px, 0, W / 2], [0, focal_px, H / 2], [0, 0, 1.0]])
+        return Camera(K, R, t, size, name=name)
+
+    @staticmethod
+    def from_P(P, size=(640, 480), name="cam"):
+        """Decompose a 3x4 projection matrix (RQ decomposition)."""
+        P = np.asarray(P, float)
+        M = P[:, :3]
+        # RQ via QR of the flipped matrix
+        Pm = np.eye(3)[::-1]
+        Q, Rr = np.linalg.qr((Pm @ M).T)
+        Kk = Pm @ Rr.T @ Pm
+        Rot = Pm @ Q.T
+
+
+========== mesh.py ==========
+"""Triangle mesh container, topology queries and file I/O.
+
+Conventions: right-handed, Z up, millimetres unless ``Mesh.units`` says otherwise.
+Faces are counter-clockwise when seen from outside (outward normals).
+
+Per-face *provenance* separates what the user supplied from what the system
+measured or guessed:
+
+    0 PRESERVED      - original geometry, not changed by evidence
+    1 RECONSTRUCTED  - positioned from measured image/depth/multi-view evidence
+    2 ESTIMATED      - inferred (symmetry, inflation, hole fill, unobserved side)
+"""
+from __future__ import annotations
+
+import base64
+import io
+import json
+import re
+import struct
+import xml.etree.ElementTree as ET
+import zipfile
+from pathlib import Path
+
+import numpy as np
+from scipy import sparse
+from scipy.sparse import csgraph
+
+from . import util
+
+PRESERVED, RECONSTRUCTED, ESTIMATED = 0, 1, 2
+PROV_NAMES = {0: "preserved", 1: "reconstructed", 2: "estimated"}
+PROV_COLORS = np.array([[150, 160, 178], [58, 168, 112], [240, 150, 48]], dtype=np.uint8)
+
+
+class MeshError(ValueError):
+    pass
+
+
+class Mesh:
+    def __init__(self, vertices, faces, face_prov=None, face_part=None, face_rgb=None,
+                 name="mesh", units="mm", part_names=None, meta=None):
+        v = np.asarray(vertices, dtype=np.float64).reshape(-1, 3)
+        f = np.asarray(faces, dtype=np.int64).reshape(-1, 3)
+        if len(f) and (f.min() < 0 or f.max() >= len(v)):
+            raise MeshError("Face index outside the vertex array")
+        self.v = np.ascontiguousarray(v)
+        self.f = np.ascontiguousarray(f)
+        m = len(self.f)
+        self.face_prov = np.zeros(m, np.uint8) if face_prov is None else np.asarray(face_prov, np.uint8).reshape(m)
+        self.face_part = np.full(m, -1, np.int32) if face_part is None else np.asarray(face_part, np.int32).reshape(m)
+        self.face_rgb = None if face_rgb is None else np.asarray(face_rgb, np.uint8).reshape(m, 3)
+        self.name = name
+        self.units = units
+        self.part_names = dict(part_names or {})
+        self.meta = dict(meta or {})
+        self._cache: dict = {}
+
+    # ------------------------------------------------------------------ basics
+    def copy(self) -> "Mesh":
+        return Mesh(self.v.copy(), self.f.copy(), self.face_prov.copy(), self.face_part.copy(),
+                    None if self.face_rgb is None else self.face_rgb.copy(), self.name, self.units,
+                    dict(self.part_names), json.loads(util.dumps(self.meta)) if self.meta else {})
+
+    def touch(self):
+        """Invalidate cached topology after changing ``v`` or ``f``."""
+        self._cache.clear()
+
+    def set_vertices(self, v):
+        self.v = np.ascontiguousarray(np.asarray(v, np.float64).reshape(-1, 3))
+        self._cache.pop("normals", None)
+        self._cache.pop("fn", None)
+        self._cache.pop("area", None)
+
+    @property
+    def n_vertices(self):
+        return len(self.v)
+
+    @property
+    def n_faces(self):
+        return len(self.f)
+
+    @property
+    def bounds(self):
+        if not len(self.v):
+            return np.zeros((2, 3))
+        return np.array([self.v.min(0), self.v.max(0)])
+
+
+========== util.py ==========
+"""Shared helpers: optional-dependency detection, timing, JSON, image I/O.
+
+Hard dependencies are only NumPy and SciPy. OpenCV, scikit-image, Pillow,
+Matplotlib, trimesh, torch and onnxruntime are optional accelerators. Every
+algorithm in this package has a NumPy/SciPy path, and the optional imports can
+be disabled for testing with the environment variable
+``RECON3D_DISABLE=cv2,skimage,PIL`` (comma separated).
+"""
+from __future__ import annotations
+
+import hashlib
+import importlib
+import json
+import os
+import struct
+import time
+import zlib
+from pathlib import Path
+
+import numpy as np
+
+_DISABLED = {s.strip().lower() for s in os.environ.get("RECON3D_DISABLE", "").split(",") if s.strip()}
+_CACHE: dict = {}
+
+
+def optional(name: str):
+    """Import an optional module, returning None if missing or disabled."""
+    key = name.lower()
+    if key in _DISABLED or key.split(".")[0] in _DISABLED:
+        return None
+    if name not in _CACHE:
+        try:
+            _CACHE[name] = importlib.import_module(name)
+        except Exception:  # ImportError, but also broken binary wheels
+            _CACHE[name] = None
+    return _CACHE[name]
+
+
+def cv2():
+    return optional("cv2")
+
+
+def skimage():
+    return optional("skimage")
+
+
+def pil():
+    return optional("PIL.Image")
+
+
+def disabled_modules():
+    return sorted(_DISABLED)
+
+
+def capability_table() -> dict:
+    """Versions of all libraries the package can use (None when unavailable)."""
+    out = {}
+    for label, mod in (("numpy", "numpy"), ("scipy", "scipy"), ("cv2", "cv2"), ("skimage", "skimage"),
+                       ("PIL", "PIL"), ("matplotlib", "matplotlib"), ("trimesh", "trimesh"),
+                       ("torch", "torch"), ("onnxruntime", "onnxruntime"), ("sklearn", "sklearn"),
+                       ("networkx", "networkx"), ("lib3mf", "lib3mf"), ("cadquery", "cadquery"),
+                       ("shapely", "shapely"), ("open3d", "open3d")):
+        m = optional(mod)
+        out[label] = None if m is None else str(getattr(m, "__version__", "present"))
+    return out
+
+
+class Timer:
+    def __init__(self, budget_s: float | None = None):
+        self.t0 = time.time()
+        self.budget = budget_s
+
+    def elapsed(self) -> float:
+        return time.time() - self.t0
+
+    def left(self) -> float:
+        return float("inf") if self.budget is None else self.budget - self.elapsed()
+
+    def expired(self) -> bool:
+        return self.left() <= 0
+
+
+class JsonEncoder(json.JSONEncoder):
+    def default(self, o):
+        if isinstance(o, np.integer):
+            return int(o)
+        if isinstance(o, np.floating):
+            f = float(o)
+            return f if np.isfinite(f) else None
+        if isinstance(o, np.bool_):
+            return bool(o)
+        if isinstance(o, np.ndarray):
+            return o.tolist()
+        if isinstance(o, Path):
+            return str(o)
+        return super().default(o)
+
+
+def dumps(obj, indent=2) -> str:
