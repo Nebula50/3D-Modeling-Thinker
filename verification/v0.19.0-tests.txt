@@ -1,0 +1,24 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0
+rootdir: skills/parametric-3d-modeling
+collected 90 items
+
+tests/test_advanced.py .......                                           [  7%]
+tests/test_audit_geometry.py ......                                      [ 14%]
+tests/test_bundle.py ....                                                [ 18%]
+tests/test_chat.py .......                                               [ 26%]
+tests/test_cloud_photo.py ..                                             [ 28%]
+tests/test_control.py ........                                           [ 37%]
+tests/test_dimensions.py ..                                              [ 40%]
+tests/test_fender.py .....                                               [ 45%]
+tests/test_global_fit.py ....                                            [ 50%]
+tests/test_intrinsics.py .....                                           [ 55%]
+tests/test_line_search.py ..                                             [ 57%]
+tests/test_local_correction.py ..                                        [ 60%]
+tests/test_panel_assembly.py ...                                         [ 63%]
+tests/test_photo_evidence.py .......                                     [ 71%]
+tests/test_project_state.py ...                                          [ 74%]
+tests/test_recon3d.py ...................                                [ 95%]
+tests/test_silhouette_calibration.py ....                                [100%]
+
+======================== 90 passed in 77.19s (0:01:17) =========================
