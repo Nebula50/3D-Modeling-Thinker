@@ -34,4 +34,19 @@ The checker extracts inner boundary pixels using a four-connected neighbourhood,
 
 If you have the original revision 6 GLB, install Trimesh and use the following command on Linux or macOS to also repeat the projection with RECON3D. The geometry is external to this example.
 
-    PYTHONPATH=v0.19.0/skills/parametric-3d-modeling/scripts python examples/bmw/recheck.py --glb /path/to/BMW.glb
+    PYTHONPATH=v0.20.0/skills/parametric-3d-modeling/scripts python examples/bmw/recheck.py --glb /path/to/BMW.glb
+
+
+## Isolate the two visible wheels with SAM on CPU
+
+![Wheel masks on the BMW render](wheels-sam.png)
+
+The [prompts](wheels.json) supply a box, a point on the wheel and a point off the wheel for each part. The names come from these prompts. SAM generated two independent masks. The example verifies part selection on the render. It cannot measure the hidden wheel surfaces or establish agreement with the original car.
+
+From the repository root, choose a new output directory and run
+
+```bash
+python v0.20.0/skills/parametric-3d-modeling/scripts/cloud_photo.py auto examples/bmw/BMW-render.png bmw-wheels --hints examples/bmw/wheels.json --offline --require-sam
+```
+
+Open `bmw-wheels/overlay.png` and inspect the numbers in `bmw-wheels/report.json`. The two masks are saved in `part-1.png` and `part-2.png`.

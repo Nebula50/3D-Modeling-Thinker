@@ -1,0 +1,296 @@
+{
+  "version": "0.20.0",
+  "system": "Linux x86_64",
+  "mode": "--offline --require-sam, Python socket audit guard, no external kit",
+  "comparison": "Pixel agreement with a saved SAM mask on the BMW render measures reproducibility only. Aloe tests check execution and cache reuse only.",
+  "saved_mask_sha256": "19c01c325f739846a13c31c0b406a8e27ba082f2b5f4b23ed7eab9585ae5b1dc",
+  "runs": [
+    {
+      "test": "package-3.11",
+      "cpython": "3.11.18",
+      "image": "examples/bmw/BMW-render.png",
+      "runtime_source": "bundled",
+      "runtime_cache_hit": false,
+      "backend": "sam2.1_tiny_onnx",
+      "device": "cpu",
+      "sam2_used": true,
+      "onnxruntime": "1.23.2",
+      "foreground_pixels": 394589,
+      "runtime_retry": null,
+      "elapsed_seconds": 9.043,
+      "hints": {
+        "regions": [
+          {
+            "id": 1,
+            "name": "object",
+            "box": [
+              48,
+              185,
+              1152,
+              730
+            ]
+          }
+        ]
+      },
+      "iou_vs_saved_mask": 1.0
+    },
+    {
+      "test": "package-3.12",
+      "cpython": "3.12.14",
+      "image": "examples/bmw/BMW-render.png",
+      "runtime_source": "bundled",
+      "runtime_cache_hit": false,
+      "backend": "sam2.1_tiny_onnx",
+      "device": "cpu",
+      "sam2_used": true,
+      "onnxruntime": "1.23.2",
+      "foreground_pixels": 394589,
+      "runtime_retry": null,
+      "elapsed_seconds": 7.561,
+      "hints": {
+        "regions": [
+          {
+            "id": 1,
+            "name": "object",
+            "box": [
+              48,
+              185,
+              1152,
+              730
+            ]
+          }
+        ]
+      },
+      "iou_vs_saved_mask": 1.0
+    },
+    {
+      "test": "package-3.13",
+      "cpython": "3.13.5",
+      "image": "examples/bmw/BMW-render.png",
+      "runtime_source": "bundled",
+      "runtime_cache_hit": false,
+      "backend": "sam2.1_tiny_onnx",
+      "device": "cpu",
+      "sam2_used": true,
+      "onnxruntime": "1.23.2",
+      "foreground_pixels": 394589,
+      "runtime_retry": null,
+      "elapsed_seconds": 10.75,
+      "hints": {
+        "regions": [
+          {
+            "id": 1,
+            "name": "object",
+            "box": [
+              48,
+              185,
+              1152,
+              730
+            ]
+          }
+        ]
+      },
+      "iou_vs_saved_mask": 1.0
+    },
+    {
+      "test": "aloeL",
+      "cpython": "3.12.14",
+      "image": "Middlebury Aloe L",
+      "runtime_source": "bundled",
+      "runtime_cache_hit": true,
+      "backend": "sam2.1_tiny_onnx",
+      "device": "cpu",
+      "sam2_used": true,
+      "onnxruntime": "1.23.2",
+      "foreground_pixels": 104522,
+      "runtime_retry": null,
+      "elapsed_seconds": 7.851,
+      "hints": {
+        "regions": [
+          {
+            "id": 1,
+            "name": "object",
+            "box": [
+              260,
+              210,
+              970,
+              940
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "aloeR",
+      "cpython": "3.12.14",
+      "image": "Middlebury Aloe R",
+      "runtime_source": "bundled",
+      "runtime_cache_hit": true,
+      "backend": "sam2.1_tiny_onnx",
+      "device": "cpu",
+      "sam2_used": true,
+      "onnxruntime": "1.23.2",
+      "foreground_pixels": 76666,
+      "runtime_retry": null,
+      "elapsed_seconds": 7.568,
+      "hints": {
+        "regions": [
+          {
+            "id": 1,
+            "name": "object",
+            "box": [
+              260,
+              210,
+              970,
+              940
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "test": "retry",
+      "cpython": "3.12.14",
+      "image": "examples/bmw/BMW-render.png",
+      "runtime_source": "bundled",
+      "runtime_cache_hit": true,
+      "backend": "sam2.1_tiny_onnx",
+      "device": "cpu",
+      "sam2_used": true,
+      "onnxruntime": "1.23.2",
+      "foreground_pixels": 394589,
+      "runtime_retry": [
+        "ValueError: ONNX Runtime is required for photo inference"
+      ],
+      "elapsed_seconds": 7.045,
+      "hints": {
+        "regions": [
+          {
+            "id": 1,
+            "name": "object",
+            "box": [
+              48,
+              185,
+              1152,
+              730
+            ]
+          }
+        ]
+      },
+      "iou_vs_saved_mask": 1.0
+    },
+    {
+      "test": "remote-sam",
+      "cpython": "3.12.14",
+      "image": "examples/bmw/BMW-render.png",
+      "runtime_source": "bundled",
+      "runtime_cache_hit": false,
+      "backend": "sam2.1_tiny_onnx",
+      "device": "cpu",
+      "sam2_used": true,
+      "onnxruntime": "1.23.2",
+      "foreground_pixels": 394589,
+      "runtime_retry": null,
+      "elapsed_seconds": 5.126,
+      "hints": {
+        "regions": [
+          {
+            "id": 1,
+            "name": "object",
+            "box": [
+              48,
+              185,
+              1152,
+              730
+            ]
+          }
+        ]
+      },
+      "iou_vs_saved_mask": 1.0
+    }
+  ],
+  "prompted_wheels": {
+    "runtime_source": "bundled",
+    "backend": "sam2.1_tiny_onnx",
+    "device": "cpu",
+    "sam2_used": true,
+    "onnxruntime": "1.23.2",
+    "parts": [
+      {
+        "id": 1,
+        "name": "predne koleso",
+        "mask_pixels": 23985,
+        "predicted_mask_iou": 0.9405502080917358,
+        "object_presence_logit": 24.10301399230957,
+        "label_pixels_after_overlap_resolution": 23985
+      },
+      {
+        "id": 2,
+        "name": "zadne koleso",
+        "mask_pixels": 15228,
+        "predicted_mask_iou": 0.9716658592224121,
+        "object_presence_logit": 23.152355194091797,
+        "label_pixels_after_overlap_resolution": 15228
+      }
+    ],
+    "elapsed_seconds": 6.836,
+    "hints": {
+      "regions": [
+        {
+          "id": 1,
+          "name": "predne koleso",
+          "box": [
+            570,
+            471,
+            702,
+            716
+          ],
+          "points": [
+            [
+              634,
+              601,
+              1
+            ],
+            [
+              579,
+              480,
+              0
+            ]
+          ]
+        },
+        {
+          "id": 2,
+          "name": "zadne koleso",
+          "box": [
+            962,
+            402,
+            1104,
+            620
+          ],
+          "points": [
+            [
+              1055,
+              509,
+              1
+            ],
+            [
+              1000,
+              413,
+              0
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "reprojection": {
+    "source": "BMW revision 6 GLB, external geometry",
+    "sha256": "4b99a6ffe1f0978ec42bf4372eac1667323ddf23fb4adf1bcf92f45b6c48c551",
+    "reference": "examples/bmw/reference-mask.png",
+    "metrics": {
+      "iou": 0.9688770776580204,
+      "mean_px": 4.391221700723036,
+      "p95_px": 19.6468827043885
+    }
+  }
+}
