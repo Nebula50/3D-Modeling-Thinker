@@ -1,0 +1,263 @@
+{
+  "version": "0.20.1",
+  "host": "Linux x86_64, glibc 2.41, CPython 3.13.5 without system ONNX Runtime",
+  "conditions": "Local data attachment simulation. Separate working folder, Python socket audit guard, --offline. No test of a particular phone session.",
+  "runs": [
+    {
+      "input": "BMW-render.png",
+      "entry": "release ZIP",
+      "report": {
+        "runtime_source": "bundled",
+        "runtime_cache_hit": false,
+        "backend": "sam2.1_tiny_onnx",
+        "sam2_used": true,
+        "onnxruntime": "1.23.2",
+        "parts": [
+          {
+            "id": 1,
+            "name": "object",
+            "mask_pixels": 394589,
+            "predicted_mask_iou": 0.9885525703430176,
+            "object_presence_logit": 20.112443923950195,
+            "label_pixels_after_overlap_resolution": 394589
+          }
+        ],
+        "runtime_retry": null,
+        "device": "cpu",
+        "sam_failure": null,
+        "hints": {
+          "regions": [
+            {
+              "id": 1,
+              "name": "object",
+              "box": [
+                48,
+                185,
+                1152,
+                730
+              ]
+            }
+          ]
+        },
+        "image_shape": [
+          876,
+          1179
+        ],
+        "foreground_pixels": 394589,
+        "requires_visual_review": true,
+        "depth_anything_used": false,
+        "metric_depth_measured": false,
+        "elapsed_seconds": 9.44,
+        "transport": "attachment"
+      }
+    },
+    {
+      "input": "Middlebury Aloe left",
+      "entry": "release ZIP",
+      "report": {
+        "runtime_source": "bundled",
+        "runtime_cache_hit": true,
+        "backend": "sam2.1_tiny_onnx",
+        "sam2_used": true,
+        "onnxruntime": "1.23.2",
+        "parts": [
+          {
+            "id": 1,
+            "name": "object",
+            "mask_pixels": 104522,
+            "predicted_mask_iou": 0.6300183534622192,
+            "object_presence_logit": 17.264911651611328,
+            "label_pixels_after_overlap_resolution": 104522
+          }
+        ],
+        "runtime_retry": null,
+        "device": "cpu",
+        "sam_failure": null,
+        "hints": {
+          "regions": [
+            {
+              "id": 1,
+              "name": "object",
+              "box": [
+                260,
+                210,
+                970,
+                940
+              ]
+            }
+          ]
+        },
+        "image_shape": [
+          1110,
+          1282
+        ],
+        "foreground_pixels": 104522,
+        "requires_visual_review": true,
+        "depth_anything_used": false,
+        "metric_depth_measured": false,
+        "elapsed_seconds": 10.052,
+        "transport": "verified_cache"
+      }
+    },
+    {
+      "input": "Middlebury Aloe right",
+      "entry": "release ZIP",
+      "report": {
+        "runtime_source": "bundled",
+        "runtime_cache_hit": true,
+        "backend": "sam2.1_tiny_onnx",
+        "sam2_used": true,
+        "onnxruntime": "1.23.2",
+        "parts": [
+          {
+            "id": 1,
+            "name": "object",
+            "mask_pixels": 76666,
+            "predicted_mask_iou": 0.6085926294326782,
+            "object_presence_logit": 16.192771911621094,
+            "label_pixels_after_overlap_resolution": 76666
+          }
+        ],
+        "runtime_retry": null,
+        "device": "cpu",
+        "sam_failure": null,
+        "hints": {
+          "regions": [
+            {
+              "id": 1,
+              "name": "object",
+              "box": [
+                260,
+                210,
+                970,
+                940
+              ]
+            }
+          ]
+        },
+        "image_shape": [
+          1110,
+          1282
+        ],
+        "foreground_pixels": 76666,
+        "requires_visual_review": true,
+        "depth_anything_used": false,
+        "metric_depth_measured": false,
+        "elapsed_seconds": 12.239,
+        "transport": "verified_cache"
+      }
+    },
+    {
+      "input": "BMW-render.png",
+      "entry": "release ZIP",
+      "report": {
+        "runtime_source": "bundled",
+        "runtime_cache_hit": true,
+        "backend": "sam2.1_tiny_onnx",
+        "sam2_used": true,
+        "onnxruntime": "1.23.2",
+        "parts": [
+          {
+            "id": 1,
+            "name": "predne koleso",
+            "mask_pixels": 23985,
+            "predicted_mask_iou": 0.9405502080917358,
+            "object_presence_logit": 24.10301399230957,
+            "label_pixels_after_overlap_resolution": 23985
+          },
+          {
+            "id": 2,
+            "name": "zadne koleso",
+            "mask_pixels": 15228,
+            "predicted_mask_iou": 0.9716658592224121,
+            "object_presence_logit": 23.152355194091797,
+            "label_pixels_after_overlap_resolution": 15228
+          }
+        ],
+        "runtime_retry": null,
+        "device": "cpu",
+        "sam_failure": null,
+        "hints": {
+          "regions": [
+            {
+              "id": 1,
+              "name": "predne koleso",
+              "box": [
+                570,
+                471,
+                702,
+                716
+              ],
+              "points": [
+                [
+                  634,
+                  601,
+                  1
+                ],
+                [
+                  579,
+                  480,
+                  0
+                ]
+              ]
+            },
+            {
+              "id": 2,
+              "name": "zadne koleso",
+              "box": [
+                962,
+                402,
+                1104,
+                620
+              ],
+              "points": [
+                [
+                  1055,
+                  509,
+                  1
+                ],
+                [
+                  1000,
+                  413,
+                  0
+                ]
+              ]
+            }
+          ]
+        },
+        "image_shape": [
+          876,
+          1179
+        ],
+        "foreground_pixels": 39213,
+        "requires_visual_review": true,
+        "depth_anything_used": false,
+        "metric_depth_measured": false,
+        "elapsed_seconds": 23.295,
+        "transport": "verified_cache"
+      }
+    },
+    {
+      "input": "BMW-render.png",
+      "entry": "standalone script",
+      "report": {
+        "sam2_used": false,
+        "sam_failure": "no_binary_access",
+        "device": "cpu",
+        "parts": [
+          {
+            "id": 1,
+            "name": "object",
+            "backend": "scipy_border",
+            "mask_pixels": 460262
+          }
+        ],
+        "backend": "scipy_border",
+        "requires_visual_review": true,
+        "foreground_pixels": 460262,
+        "metric_depth_measured": false,
+        "transport": "text_only"
+      }
+    }
+  ]
+}
