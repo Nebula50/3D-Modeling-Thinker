@@ -1,0 +1,27 @@
+{
+  "target": "examples/bmw/model-mask.png",
+  "image": "examples/bmw/BMW-render.png",
+  "box": [
+    48,
+    185,
+    1152,
+    730
+  ],
+  "inference": {
+    "method": "SAM2.1 Tiny",
+    "provider": "CPUExecutionProvider",
+    "metrics": [
+      {
+        "id": 1,
+        "name": "foreground",
+        "mask_pixels": 394589,
+        "predicted_mask_iou": 0.9885525703430176,
+        "object_presence_logit": 20.112443923950195,
+        "label_pixels_after_overlap_resolution": 394589
+      }
+    ]
+  },
+  "sam_iou": 0.9955822065728885,
+  "border_iou": 0.11653011682597482,
+  "auto_iou": 0.11923582663227633
+}

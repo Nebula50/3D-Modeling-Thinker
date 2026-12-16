@@ -1,0 +1,870 @@
+{
+  "v0.20.1": [
+    {
+      "operation": "box",
+      "scale": 0.5,
+      "seconds": 0.015432446999966487,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 361240
+    },
+    {
+      "operation": "cylinder",
+      "scale": 0.5,
+      "seconds": 0.009430264999991778,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 362008
+    },
+    {
+      "operation": "sphere",
+      "scale": 0.5,
+      "seconds": 0.004893425999853207,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 362136
+    },
+    {
+      "operation": "torus",
+      "scale": 0.5,
+      "seconds": 0.05629547600005935,
+      "volume_error": 3.8413716652030416e-14,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 362264
+    },
+    {
+      "operation": "extrude",
+      "scale": 0.5,
+      "seconds": 0.011301042000013695,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 362264
+    },
+    {
+      "operation": "revolve",
+      "scale": 0.5,
+      "seconds": 0.014388560000043071,
+      "volume_error": 4.39648317751562e-14,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 362520
+    },
+    {
+      "operation": "sweep",
+      "scale": 0.5,
+      "seconds": 0.011244536000049266,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 363800
+    },
+    {
+      "operation": "loft",
+      "scale": 0.5,
+      "seconds": 0.008071421000067858,
+      "volume_error": 5.112577028398846e-13,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 364184
+    },
+    {
+      "operation": "join",
+      "scale": 0.5,
+      "seconds": 0.020582352000019455,
+      "volume_error": 6.661338147750939e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 365720
+    },
+    {
+      "operation": "cut",
+      "scale": 0.5,
+      "seconds": 0.019666177999852152,
+      "volume_error": 3.6637359812630166e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 365720
+    },
+    {
+      "operation": "intersect",
+      "scale": 0.5,
+      "seconds": 0.013867621999906987,
+      "volume_error": 1.1102230246251565e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 365848
+    },
+    {
+      "operation": "fillet",
+      "scale": 0.5,
+      "seconds": 0.026825048999853607,
+      "volume_error": 3.552713678800501e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367000
+    },
+    {
+      "operation": "chamfer",
+      "scale": 0.5,
+      "seconds": 0.018483248000165986,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367128
+    },
+    {
+      "operation": "shell",
+      "scale": 0.5,
+      "seconds": 0.02397599200003242,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367640
+    },
+    {
+      "operation": "move_copy",
+      "scale": 0.5,
+      "seconds": 0.008595624000008684,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367896
+    },
+    {
+      "operation": "mirror",
+      "scale": 0.5,
+      "seconds": 0.009106354999858013,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367896
+    },
+    {
+      "operation": "scale",
+      "scale": 0.5,
+      "seconds": 0.011017873999890071,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367896
+    },
+    {
+      "operation": "hole",
+      "scale": 0.5,
+      "seconds": 0.01941186299995934,
+      "volume_error": 2.4424906541753444e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367896
+    },
+    {
+      "operation": "box",
+      "scale": 1,
+      "seconds": 0.009178084000041054,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367896
+    },
+    {
+      "operation": "cylinder",
+      "scale": 1,
+      "seconds": 0.007436870999981693,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367896
+    },
+    {
+      "operation": "sphere",
+      "scale": 1,
+      "seconds": 0.004958514999998442,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367896
+    },
+    {
+      "operation": "torus",
+      "scale": 1,
+      "seconds": 0.056402938000019276,
+      "volume_error": 3.8413716652030416e-14,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367896
+    },
+    {
+      "operation": "extrude",
+      "scale": 1,
+      "seconds": 0.011291046999986065,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367896
+    },
+    {
+      "operation": "revolve",
+      "scale": 1,
+      "seconds": 0.01313958199989429,
+      "volume_error": 4.39648317751562e-14,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367896
+    },
+    {
+      "operation": "sweep",
+      "scale": 1,
+      "seconds": 0.00957419199994547,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367896
+    },
+    {
+      "operation": "loft",
+      "scale": 1,
+      "seconds": 0.007661740999992617,
+      "volume_error": 5.112577028398846e-13,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367896
+    },
+    {
+      "operation": "join",
+      "scale": 1,
+      "seconds": 0.019933451000042623,
+      "volume_error": 6.661338147750939e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368024
+    },
+    {
+      "operation": "cut",
+      "scale": 1,
+      "seconds": 0.020818899999994755,
+      "volume_error": 3.6637359812630166e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368024
+    },
+    {
+      "operation": "intersect",
+      "scale": 1,
+      "seconds": 0.01488914699984889,
+      "volume_error": 1.1102230246251565e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368152
+    },
+    {
+      "operation": "fillet",
+      "scale": 1,
+      "seconds": 0.02427459299997281,
+      "volume_error": 3.552713678800501e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368152
+    },
+    {
+      "operation": "chamfer",
+      "scale": 1,
+      "seconds": 0.018156345000079455,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368152
+    },
+    {
+      "operation": "shell",
+      "scale": 1,
+      "seconds": 0.02388541499999519,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "move_copy",
+      "scale": 1,
+      "seconds": 0.008707412000148906,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "mirror",
+      "scale": 1,
+      "seconds": 0.009260388000029707,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "scale",
+      "scale": 1,
+      "seconds": 0.01074835700001131,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "hole",
+      "scale": 1,
+      "seconds": 0.04743312000005062,
+      "volume_error": 2.4424906541753444e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "box",
+      "scale": 2,
+      "seconds": 0.015643356000055064,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "cylinder",
+      "scale": 2,
+      "seconds": 0.008371172999886767,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "sphere",
+      "scale": 2,
+      "seconds": 0.005122232999838161,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "torus",
+      "scale": 2,
+      "seconds": 0.05614193399992473,
+      "volume_error": 3.8413716652030416e-14,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "extrude",
+      "scale": 2,
+      "seconds": 0.01103801499994006,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "revolve",
+      "scale": 2,
+      "seconds": 0.013135684999951991,
+      "volume_error": 4.39648317751562e-14,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "sweep",
+      "scale": 2,
+      "seconds": 0.00990313000011156,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "loft",
+      "scale": 2,
+      "seconds": 0.007748052000124517,
+      "volume_error": 5.112577028398846e-13,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "join",
+      "scale": 2,
+      "seconds": 0.020645317000116847,
+      "volume_error": 6.661338147750939e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "cut",
+      "scale": 2,
+      "seconds": 0.02190147600003911,
+      "volume_error": 3.6637359812630166e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "intersect",
+      "scale": 2,
+      "seconds": 0.017015320000155043,
+      "volume_error": 1.1102230246251565e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368280
+    },
+    {
+      "operation": "fillet",
+      "scale": 2,
+      "seconds": 0.026956698000049073,
+      "volume_error": 3.552713678800501e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368408
+    },
+    {
+      "operation": "chamfer",
+      "scale": 2,
+      "seconds": 0.021067005000077188,
+      "volume_error": 1.4432899320127035e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368408
+    },
+    {
+      "operation": "shell",
+      "scale": 2,
+      "seconds": 0.023602547999871604,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368536
+    },
+    {
+      "operation": "move_copy",
+      "scale": 2,
+      "seconds": 0.008721432999891476,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368536
+    },
+    {
+      "operation": "mirror",
+      "scale": 2,
+      "seconds": 0.009097751999888715,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368536
+    },
+    {
+      "operation": "scale",
+      "scale": 2,
+      "seconds": 0.010666683000181365,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368536
+    },
+    {
+      "operation": "hole",
+      "scale": 2,
+      "seconds": 0.02035295599989695,
+      "volume_error": 2.4424906541753444e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368536
+    }
+  ],
+  "v0.21.0": [
+    {
+      "operation": "box",
+      "scale": 0.5,
+      "seconds": 0.0163735840001209,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 360608
+    },
+    {
+      "operation": "cylinder",
+      "scale": 0.5,
+      "seconds": 0.00918744500017965,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 361504
+    },
+    {
+      "operation": "sphere",
+      "scale": 0.5,
+      "seconds": 0.004980356000032771,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 361632
+    },
+    {
+      "operation": "torus",
+      "scale": 0.5,
+      "seconds": 0.05997456599993711,
+      "volume_error": 3.8413716652030416e-14,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 361760
+    },
+    {
+      "operation": "extrude",
+      "scale": 0.5,
+      "seconds": 0.06158299700018688,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 361760
+    },
+    {
+      "operation": "revolve",
+      "scale": 0.5,
+      "seconds": 0.024850465000099575,
+      "volume_error": 4.39648317751562e-14,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 362016
+    },
+    {
+      "operation": "sweep",
+      "scale": 0.5,
+      "seconds": 0.012488173000065217,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 363168
+    },
+    {
+      "operation": "loft",
+      "scale": 0.5,
+      "seconds": 0.008249888000136707,
+      "volume_error": 5.112577028398846e-13,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 363552
+    },
+    {
+      "operation": "join",
+      "scale": 0.5,
+      "seconds": 0.022419380999963323,
+      "volume_error": 6.661338147750939e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 365472
+    },
+    {
+      "operation": "cut",
+      "scale": 0.5,
+      "seconds": 0.020137173000193798,
+      "volume_error": 3.6637359812630166e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 365472
+    },
+    {
+      "operation": "intersect",
+      "scale": 0.5,
+      "seconds": 0.015044906999946761,
+      "volume_error": 1.1102230246251565e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 365472
+    },
+    {
+      "operation": "fillet",
+      "scale": 0.5,
+      "seconds": 0.030520985000066503,
+      "volume_error": 3.552713678800501e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 366752
+    },
+    {
+      "operation": "chamfer",
+      "scale": 0.5,
+      "seconds": 0.02178764600012073,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 366880
+    },
+    {
+      "operation": "shell",
+      "scale": 0.5,
+      "seconds": 0.024868602999958966,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367392
+    },
+    {
+      "operation": "move_copy",
+      "scale": 0.5,
+      "seconds": 0.009229026999946655,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367520
+    },
+    {
+      "operation": "mirror",
+      "scale": 0.5,
+      "seconds": 0.009810286000174528,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367520
+    },
+    {
+      "operation": "scale",
+      "scale": 0.5,
+      "seconds": 0.010747371999968891,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367520
+    },
+    {
+      "operation": "hole",
+      "scale": 0.5,
+      "seconds": 0.021289102999844545,
+      "volume_error": 2.4424906541753444e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367520
+    },
+    {
+      "operation": "box",
+      "scale": 1,
+      "seconds": 0.00972850399989511,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367520
+    },
+    {
+      "operation": "cylinder",
+      "scale": 1,
+      "seconds": 0.007551092000085191,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367520
+    },
+    {
+      "operation": "sphere",
+      "scale": 1,
+      "seconds": 0.004795949000026667,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367520
+    },
+    {
+      "operation": "torus",
+      "scale": 1,
+      "seconds": 0.05779779299996335,
+      "volume_error": 3.8413716652030416e-14,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367520
+    },
+    {
+      "operation": "extrude",
+      "scale": 1,
+      "seconds": 0.01193745199998375,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367520
+    },
+    {
+      "operation": "revolve",
+      "scale": 1,
+      "seconds": 0.013676260000011098,
+      "volume_error": 4.39648317751562e-14,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367520
+    },
+    {
+      "operation": "sweep",
+      "scale": 1,
+      "seconds": 0.010334868999962055,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367520
+    },
+    {
+      "operation": "loft",
+      "scale": 1,
+      "seconds": 0.008161433999930523,
+      "volume_error": 5.112577028398846e-13,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367520
+    },
+    {
+      "operation": "join",
+      "scale": 1,
+      "seconds": 0.02067881299990404,
+      "volume_error": 6.661338147750939e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367648
+    },
+    {
+      "operation": "cut",
+      "scale": 1,
+      "seconds": 0.02177088400003413,
+      "volume_error": 3.6637359812630166e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367648
+    },
+    {
+      "operation": "intersect",
+      "scale": 1,
+      "seconds": 0.014866869000115912,
+      "volume_error": 1.1102230246251565e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367648
+    },
+    {
+      "operation": "fillet",
+      "scale": 1,
+      "seconds": 0.024699260000033973,
+      "volume_error": 3.552713678800501e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367776
+    },
+    {
+      "operation": "chamfer",
+      "scale": 1,
+      "seconds": 0.018479389000049196,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367776
+    },
+    {
+      "operation": "shell",
+      "scale": 1,
+      "seconds": 0.024225863999845387,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "move_copy",
+      "scale": 1,
+      "seconds": 0.008903236000151082,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "mirror",
+      "scale": 1,
+      "seconds": 0.00996667399999751,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "scale",
+      "scale": 1,
+      "seconds": 0.011097312000174497,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "hole",
+      "scale": 1,
+      "seconds": 0.0200507539998398,
+      "volume_error": 2.4424906541753444e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "box",
+      "scale": 2,
+      "seconds": 0.009281967999868357,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "cylinder",
+      "scale": 2,
+      "seconds": 0.007479594000187717,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "sphere",
+      "scale": 2,
+      "seconds": 0.004796598999973867,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "torus",
+      "scale": 2,
+      "seconds": 0.05682277999994767,
+      "volume_error": 3.8413716652030416e-14,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "extrude",
+      "scale": 2,
+      "seconds": 0.011438687999998365,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "revolve",
+      "scale": 2,
+      "seconds": 0.013816972000086025,
+      "volume_error": 4.39648317751562e-14,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "sweep",
+      "scale": 2,
+      "seconds": 0.00970902400013074,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "loft",
+      "scale": 2,
+      "seconds": 0.007782762000033472,
+      "volume_error": 5.112577028398846e-13,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "join",
+      "scale": 2,
+      "seconds": 0.021078005999925153,
+      "volume_error": 6.661338147750939e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "cut",
+      "scale": 2,
+      "seconds": 0.02114823300007629,
+      "volume_error": 3.6637359812630166e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "intersect",
+      "scale": 2,
+      "seconds": 0.015088024000078804,
+      "volume_error": 1.1102230246251565e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "fillet",
+      "scale": 2,
+      "seconds": 0.025342110999872602,
+      "volume_error": 3.552713678800501e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 367904
+    },
+    {
+      "operation": "chamfer",
+      "scale": 2,
+      "seconds": 0.019841226999915307,
+      "volume_error": 1.4432899320127035e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368032
+    },
+    {
+      "operation": "shell",
+      "scale": 2,
+      "seconds": 0.024003868000136208,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368160
+    },
+    {
+      "operation": "move_copy",
+      "scale": 2,
+      "seconds": 0.00846271099999285,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368160
+    },
+    {
+      "operation": "mirror",
+      "scale": 2,
+      "seconds": 0.009350872000140953,
+      "volume_error": 0.0,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368160
+    },
+    {
+      "operation": "scale",
+      "scale": 2,
+      "seconds": 0.01066571000001204,
+      "volume_error": 2.220446049250313e-16,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368160
+    },
+    {
+      "operation": "hole",
+      "scale": 2,
+      "seconds": 0.020606704000101672,
+      "volume_error": 2.4424906541753444e-15,
+      "extent_delta_mm": 0.0,
+      "peak_rss_kib": 368160
+    }
+  ]
+}

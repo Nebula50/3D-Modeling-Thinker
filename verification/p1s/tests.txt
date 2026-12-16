@@ -1,0 +1,38 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.14, pytest-9.2.0, pluggy-1.7.0
+rootdir: /workspace/repo/v0.21.0/skills/parametric-3d-modeling
+configfile: pytest.ini
+plugins: platformdirs-4.15.1, dash-4.5.2, anyio-4.14.2
+collected 125 items
+
+tests/test_advanced.py .......                                           [  5%]
+tests/test_audit_geometry.py ......                                      [ 10%]
+tests/test_bundle.py ....                                                [ 13%]
+tests/test_bundled_runtime.py ...........                                [ 22%]
+tests/test_chat.py .......                                               [ 28%]
+tests/test_chat_start.py ....                                            [ 31%]
+tests/test_cloud_photo.py ..                                             [ 32%]
+tests/test_control.py ........                                           [ 39%]
+tests/test_dimensions.py ..                                              [ 40%]
+tests/test_fender.py .....                                               [ 44%]
+tests/test_global_fit.py ....                                            [ 48%]
+tests/test_intrinsics.py .....                                           [ 52%]
+tests/test_line_search.py ..                                             [ 53%]
+tests/test_local_correction.py ..                                        [ 55%]
+tests/test_panel_assembly.py ...                                         [ 57%]
+tests/test_photo_evidence.py .......                                     [ 63%]
+tests/test_production.py ....................                            [ 79%]
+tests/test_project_state.py ...                                          [ 81%]
+tests/test_recon3d.py ...................                                [ 96%]
+tests/test_silhouette_calibration.py ....                                [100%]
+
+=============================== warnings summary ===============================
+../../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================== 125 passed, 1 warning in 68.51s (0:01:08) ===================

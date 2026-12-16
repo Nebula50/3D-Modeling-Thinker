@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "3d-modeling-thinker",
+  "version": "0.22.0",
+  "description": "Design 3D models with adaptive surface refinement, verify CAD fidelity, run P1S batches with Bambu Studio and prepare manual MakerWorld drafts. Reconstruct or locally refine geometry from calibrated reference photos and report geometric uncertainty. Use native Autodesk Fusion MCP in supported local desktop sessions.",
+  "author": {
+    "name": "Radovan Muller"
+  },
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": false,
+      "interface": {
+        "category": "Developer Tools",
+        "capabilities": [],
+        "composerIcon": "./assets/cube.svg",
+        "defaultPrompt": [
+          "Urob 3D model",
+          "Chcem 3D model",
+          "Vytvor 3D model"
+        ],
+        "developerName": "Radovan Muller",
+        "displayName": "3D Modeling Thinker",
+        "logo": "./assets/cube.svg",
+        "longDescription": "Automaticky zjemňuje zakrivené plochy pri tvorbe modelu, meria odchýlky od CAD a pripravuje dávky pre P1S a koncepty pre MakerWorld. Z referenčných fotografií rekonštruuje alebo lokálne upravuje geometriu a meria odchýlky. Podporuje export 3MF a náhľad z exportovaného modelu. V podporovanej lokálnej desktopovej relácii umožňuje natívne modelovanie v Autodesk Fusion cez jeho MCP server.",
+        "shortDescription": "Parametrické 3D modelovanie"
+      }
+    }
+  }
+}

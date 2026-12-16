@@ -1,0 +1,549 @@
+{
+  "id": "macro",
+  "version": "0.22.0",
+  "cache_key": "36ad877b5567ef6e3361754158dbf5e4a3a7fa3c9d5d1b624ac5c0fb3bb11d5f",
+  "status": "review",
+  "attempts": [
+    {
+      "pass": 0,
+      "checks": [
+        {
+          "name": "body",
+          "before": {
+            "vertices": 58103,
+            "faces": 116202,
+            "boundary_edges": 0,
+            "nonmanifold_edges": 0,
+            "inconsistent_edges": 0,
+            "degenerate_faces": 0,
+            "closed_edge_manifold": true,
+            "signed_volume": 85760.14446558974,
+            "dimensions": [
+              72.5,
+              147.46,
+              12.03
+            ],
+            "duplicate_vertices": 0,
+            "duplicate_faces": 0,
+            "components": 1,
+            "watertight": true,
+            "outward": true,
+            "nonmanifold_vertices": 0,
+            "self_intersection": false,
+            "valid": true
+          },
+          "walls": {
+            "rays": 32048,
+            "opposing_hits": 28837,
+            "min_mm": 0.9100096289551252,
+            "thin_hits": 0,
+            "fragile_hits": 278,
+            "hit_fraction": 1.0,
+            "limit_mm": 0.8,
+            "passed": true
+          }
+        }
+      ],
+      "profile": {
+        "material": "PLA",
+        "layer": 0.12,
+        "infill": 15,
+        "nozzle_mm": 0.4,
+        "walls": 3,
+        "bed_mm": [
+          256,
+          256,
+          256
+        ]
+      },
+      "inspection_seconds": 1.6255246740001894,
+      "export_seconds": 5.106975110000349,
+      "slice_seconds": 2.3315454900002806,
+      "slicing": {
+        "status": "sliced",
+        "details": [
+          {
+            "status": "sliced",
+            "seconds": 3499.1337890625,
+            "imported_mm": [
+              72.5,
+              147.459991,
+              12.03
+            ],
+            "profile_sha256": "e5b8b815b8d6cf5d29b0c90244bff7a6411875247f7f812384eb28adf47bd883",
+            "warnings": "",
+            "triangles": 116202,
+            "slicer": "BambuStudio 02.09.02.65",
+            "layers": 100,
+            "grams": 37.46,
+            "support_g": 0.018611223049492184,
+            "height_limit_mm": 250.0,
+            "features": [
+              "Bottom surface",
+              "Bridge",
+              "Custom",
+              "Floating vertical shell",
+              "Gap infill",
+              "Inner wall",
+              "Internal solid infill",
+              "Outer wall",
+              "Overhang wall",
+              "Sparse infill",
+              "Support",
+              "Support interface",
+              "Top surface"
+            ]
+          }
+        ],
+        "plate_count": 1,
+        "seconds": 3499.1337890625,
+        "grams": 37.46,
+        "support_g": 0.018611223049492184,
+        "layers": 100
+      },
+      "render_seconds": 5.263103481000144,
+      "score": {
+        "geometry": 25,
+        "printability": 23.94,
+        "visual": 18.47,
+        "originality": 15,
+        "efficiency": 13.42,
+        "total": 95.83,
+        "nearest_distance": 0.5793496414209526,
+        "legal_originality_verified": false
+      }
+    }
+  ],
+  "publication": "manual_only",
+  "exclusive": false,
+  "physical_test": false,
+  "source_hash": "36ad877b5567ef6e3361754158dbf5e4a3a7fa3c9d5d1b624ac5c0fb3bb11d5f",
+  "source": {
+    "design": "step",
+    "parameters": {},
+    "quality": "macro"
+  },
+  "generation_seconds": 9.997356529998797,
+  "parts": [
+    {
+      "name": "body",
+      "topology": {
+        "vertices": 58103,
+        "faces": 116202,
+        "boundary_edges": 0,
+        "nonmanifold_edges": 0,
+        "inconsistent_edges": 0,
+        "degenerate_faces": 0,
+        "closed_edge_manifold": true,
+        "signed_volume": 85760.14446558974,
+        "dimensions": [
+          72.5,
+          147.46,
+          12.03
+        ],
+        "duplicate_vertices": 0,
+        "duplicate_faces": 0,
+        "components": 1,
+        "watertight": true,
+        "outward": true,
+        "nonmanifold_vertices": 0,
+        "self_intersection": false,
+        "valid": true
+      },
+      "fidelity": {
+        "method": "absolute CAD tessellation",
+        "quality": "macro",
+        "target_sampled_mm": 0.0015,
+        "dimension_mm": 0.001,
+        "attempts": [
+          {
+            "triangles": 116202,
+            "max_sampled_mm": 0.0010493173930712,
+            "extent_error_mm": 2.0000004496978363e-07,
+            "corner_error_mm": 1.0000002248489182e-07,
+            "relative_volume_error": 3.2391122191111066e-06,
+            "angle_rad": 0.023,
+            "boundary_mm": 0.00045,
+            "interior_mm": 0.00105
+          }
+        ],
+        "surfaces": {
+          "EXTRUSION": {
+            "faces": 4,
+            "triangles": 20074,
+            "added_triangles": 728,
+            "samples": 32768,
+            "max_mm": 0.0010493173930712
+          },
+          "PLANE": {
+            "faces": 74,
+            "triangles": 33302,
+            "added_triangles": 0,
+            "samples": 0,
+            "max_mm": 0.0
+          },
+          "BSPLINE": {
+            "faces": 8,
+            "triangles": 2976,
+            "added_triangles": 0,
+            "samples": 3072,
+            "max_mm": 0.0002205157250294198
+          },
+          "CYLINDER": {
+            "faces": 37,
+            "triangles": 29788,
+            "added_triangles": 0,
+            "samples": 119152,
+            "max_mm": 0.00020705131280784883
+          },
+          "CONE": {
+            "faces": 21,
+            "triangles": 30062,
+            "added_triangles": 0,
+            "samples": 120248,
+            "max_mm": 0.0005691568733184188
+          }
+        }
+      },
+      "walls": {
+        "rays": 32048,
+        "opposing_hits": 28837,
+        "min_mm": 0.9100096289551252,
+        "thin_hits": 0,
+        "fragile_hits": 278,
+        "hit_fraction": 1.0,
+        "limit_mm": 0.8,
+        "passed": true
+      },
+      "orientation": {
+        "up": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "bed_contact_mm2": 10196.907859138591,
+        "margin_mm": 34.64707505237104,
+        "overhang_mm2": 115.702909325841,
+        "support_risk": true,
+        "dimensions_mm": [
+          72.5,
+          147.46,
+          12.03
+        ],
+        "fits": true,
+        "stable": true,
+        "cost": -0.00776988010556779
+      },
+      "candidates": [
+        {
+          "up": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "bed_contact_mm2": 10196.907859138591,
+          "margin_mm": 34.64707505237104,
+          "overhang_mm2": 115.702909325841,
+          "support_risk": true,
+          "dimensions_mm": [
+            72.5,
+            147.46,
+            12.03
+          ],
+          "fits": true,
+          "stable": true,
+          "cost": -0.00776988010556779
+        },
+        {
+          "up": [
+            -0.0,
+            -1.0,
+            -0.0
+          ],
+          "bed_contact_mm2": 293.3299592587512,
+          "margin_mm": 3.2381199419299946,
+          "overhang_mm2": 291.76561428614923,
+          "support_risk": true,
+          "dimensions_mm": [
+            12.03,
+            72.5,
+            147.46
+          ],
+          "fits": true,
+          "stable": false,
+          "cost": 0.03644887638701344
+        },
+        {
+          "up": [
+            0.0,
+            1.0,
+            0.0
+          ],
+          "bed_contact_mm2": 258.7203982269067,
+          "margin_mm": 3.2381199419300106,
+          "overhang_mm2": 326.37494811193324,
+          "support_risk": true,
+          "dimensions_mm": [
+            12.03,
+            72.5,
+            147.46
+          ],
+          "fits": true,
+          "stable": false,
+          "cost": 0.037905742342440485
+        },
+        {
+          "up": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "bed_contact_mm2": 38.09278038012494,
+          "margin_mm": -6.628743311712057,
+          "overhang_mm2": 1086.8591536385554,
+          "support_risk": true,
+          "dimensions_mm": [
+            12.03,
+            147.46,
+            72.5
+          ],
+          "fits": true,
+          "stable": false,
+          "cost": 0.056441000541803045
+        },
+        {
+          "up": [
+            -1.0,
+            -0.0,
+            -0.0
+          ],
+          "bed_contact_mm2": 11.228180380124991,
+          "margin_mm": -37.21497150577005,
+          "overhang_mm2": 1110.023977815838,
+          "support_risk": true,
+          "dimensions_mm": [
+            12.03,
+            147.46,
+            72.5
+          ],
+          "fits": true,
+          "stable": false,
+          "cost": 0.05742138084890999
+        },
+        {
+          "up": [
+            -0.0,
+            -0.0,
+            -1.0
+          ],
+          "bed_contact_mm2": 128.82657752462273,
+          "margin_mm": -35.44373821903906,
+          "overhang_mm2": 10012.591102265895,
+          "support_risk": true,
+          "dimensions_mm": [
+            72.5,
+            147.46,
+            12.03
+          ],
+          "fits": true,
+          "stable": false,
+          "cost": 0.40907923757052217
+        }
+      ],
+      "volume_mm3": 85760.1444655841,
+      "area_mm2": 24587.484063623895,
+      "export": {
+        "name": "body",
+        "source_to_print": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            92.2
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            54.269999999999996
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.387778780781e-16
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "3mf_exact": true,
+        "stl_max_displacement_mm": 1.0633661228757449e-05,
+        "stl_corner_error_mm": 4.272460955689894e-06,
+        "obj_max_displacement_mm": 0.0,
+        "obj_corner_error_mm": 0.0,
+        "step_in_assembly_frame": {
+          "extent_corner_error_mm": 0.0,
+          "name": "design",
+          "solids": 1,
+          "volume_mm3": 85760.42225322049,
+          "bounds_mm": [
+            72.5,
+            147.46000020000005,
+            12.030000100000004
+          ],
+          "min_corner_mm": [
+            -0.4500000000000002,
+            -1.0000001243449787e-07,
+            -1.0000000241473507e-07
+          ],
+          "max_corner_mm": [
+            72.05,
+            147.46000010000003,
+            12.030000000000001
+          ]
+        }
+      },
+      "color": "#72879E"
+    }
+  ],
+  "joint": null,
+  "signature": [
+    [
+      2.0,
+      1.0,
+      12.64320235275124,
+      0.21408028690720793,
+      0.9287215669614026,
+      1.1364521781715626
+    ]
+  ],
+  "profile": {
+    "material": "PLA",
+    "layer": 0.12,
+    "infill": 15,
+    "nozzle_mm": 0.4,
+    "walls": 3,
+    "bed_mm": [
+      256,
+      256,
+      256
+    ]
+  },
+  "slicing": {
+    "status": "sliced",
+    "details": [
+      {
+        "status": "sliced",
+        "seconds": 3499.1337890625,
+        "imported_mm": [
+          72.5,
+          147.459991,
+          12.03
+        ],
+        "profile_sha256": "e5b8b815b8d6cf5d29b0c90244bff7a6411875247f7f812384eb28adf47bd883",
+        "warnings": "",
+        "triangles": 116202,
+        "slicer": "BambuStudio 02.09.02.65",
+        "layers": 100,
+        "grams": 37.46,
+        "support_g": 0.018611223049492184,
+        "height_limit_mm": 250.0,
+        "features": [
+          "Bottom surface",
+          "Bridge",
+          "Custom",
+          "Floating vertical shell",
+          "Gap infill",
+          "Inner wall",
+          "Internal solid infill",
+          "Outer wall",
+          "Overhang wall",
+          "Sparse infill",
+          "Support",
+          "Support interface",
+          "Top surface"
+        ]
+      }
+    ],
+    "plate_count": 1,
+    "seconds": 3499.1337890625,
+    "grams": 37.46,
+    "support_g": 0.018611223049492184,
+    "layers": 100
+  },
+  "assembled_mm": [
+    72.5,
+    147.46000000000004,
+    12.03
+  ],
+  "renders": {
+    "perspective": {
+      "coverage": 0.27279747856987846,
+      "sample_size_px": 1536,
+      "contrast": 22.34995460510254,
+      "clipped": false
+    },
+    "front": {
+      "coverage": 0.09844835069444445,
+      "sample_size_px": 960,
+      "contrast": 18.06638526916504,
+      "clipped": false
+    },
+    "rear": {
+      "coverage": 0.09844835069444445,
+      "sample_size_px": 960,
+      "contrast": 18.60148048400879,
+      "clipped": false
+    },
+    "side": {
+      "coverage": 0.043375651041666664,
+      "sample_size_px": 960,
+      "contrast": 16.245399475097656,
+      "clipped": false
+    },
+    "top": {
+      "coverage": 0.3461566840277778,
+      "sample_size_px": 960,
+      "contrast": 5.942843914031982,
+      "clipped": false
+    },
+    "detail": {
+      "coverage": 0.8059717814127604,
+      "sample_size_px": 1536,
+      "contrast": 18.38416862487793,
+      "clipped": true
+    }
+  },
+  "score": {
+    "geometry": 25,
+    "printability": 23.94,
+    "visual": 18.47,
+    "originality": 15,
+    "efficiency": 13.42,
+    "total": 95.83,
+    "nearest_distance": 0.5793496414209526,
+    "legal_originality_verified": false
+  },
+  "selected_pass": 0,
+  "worker_peak_rss_kib": 842624,
+  "seconds": 24.34159446999911,
+  "rss_end_bytes": 706256896,
+  "artifacts": {
+    "top.png": "53253442dde4ce597fa66d3fa503671234a592b6d921a1e7cd21dd3d18c49e34",
+    "detail.png": "7a9417f1a720854aff14dd543c83f74d429a88a28c1f84f124217b6f7d064bc8",
+    "makerworld-draft.md": "0366e172a2293737edae2750218e63e400d909fb6d05171eb7ec02452fe1e074",
+    "perspective.png": "a290a98f4d896a2e4b707b0f9cad4a6b9cf45b35e558bc5c0b9a9221d88eb8d8",
+    "rear.png": "caf135a0fb5a1ef66b6d4acbe663f13af2b5c1eeeda800dfad514aba455edea2",
+    "front.png": "f875ee4aa5fe847c85be9c4f60ad1b3b125df46f213587bf64138f030ac620a8",
+    "side.png": "968d2b90e18173920723047a89a9b6332269235ae2b8c8d2ac04529827b24310",
+    "job.json": "bf84b8524d2500c3c4046a50111f760a6dd35a5c9b1e085d8844bbc38af75b6f",
+    "body/design.step": "eec3228cb5c1ac9a615ac6edda39ff1afe5bab093c500ad167653ca21310e44a",
+    "body/model.stl": "fcfd8a5e029682a0317bd9cf7973f213ac9712408ce789c497518b83bee89396",
+    "body/model.obj": "ac0b330f1e8346b545c36d59da523989970dd362b581829b9f2170cff7dc819b",
+    "body/model.3mf": "5b88de019fbe5f5fb44295a667fc2b98e141ded614a6ef1e3d1c915e5513eb13"
+  }
+}

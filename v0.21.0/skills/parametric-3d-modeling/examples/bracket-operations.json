@@ -1,0 +1,13 @@
+{
+  "parameters": {"boss_diameter": 14},
+  "steps": [
+    {"name": "base", "operation": "extrude", "profile": {"rectangle": [38, 24]}, "distance": 5},
+    {"name": "boss", "operation": "cylinder", "diameter": {"param": "boss_diameter"}, "height": 14},
+    {"name": "union", "operation": "combine", "mode": "join", "input": "base", "tool": "boss"},
+    {"name": "softened", "operation": "fillet", "input": "union", "edges": "vertical", "size": 1.4},
+    {"name": "left-hole", "operation": "hole", "input": "softened", "center": [-13, 0], "diameter": 3.2},
+    {"name": "finished", "operation": "hole", "input": "left-hole", "center": [13, 0], "diameter": 3.2}
+  ],
+  "result": "finished",
+  "expected_solids": 1
+}

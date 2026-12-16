@@ -1,0 +1,38 @@
+{
+  "key-rail_body": {
+    "open3d_pairs": 200,
+    "cgal_intersection": false,
+    "separated_by_over_1e_9_mm": 200,
+    "min_projected_gap_mm": 0.1073904946607043
+  },
+  "owl_owl": {
+    "open3d_pairs": 1,
+    "cgal_intersection": false,
+    "separated_by_over_1e_9_mm": 1,
+    "min_projected_gap_mm": 0.0016851574649725297
+  },
+  "rabbit_rabbit": {
+    "open3d_pairs": 2,
+    "cgal_intersection": false,
+    "separated_by_over_1e_9_mm": 2,
+    "min_projected_gap_mm": 8.466262694343538e-05
+  },
+  "star-lantern_body": {
+    "open3d_pairs": 1,
+    "cgal_intersection": false,
+    "separated_by_over_1e_9_mm": 1,
+    "min_projected_gap_mm": 0.02477056308359441
+  },
+  "tin_lid": {
+    "open3d_pairs": 46,
+    "cgal_intersection": false,
+    "separated_by_over_1e_9_mm": 46,
+    "min_projected_gap_mm": 0.056783034148165504
+  },
+  "whale_whale": {
+    "open3d_pairs": 3,
+    "cgal_intersection": false,
+    "separated_by_over_1e_9_mm": 3,
+    "min_projected_gap_mm": 1.2400545194071495e-05
+  }
+}

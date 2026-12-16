@@ -1,0 +1,245 @@
+[
+  {
+    "id": "cable-comb",
+    "prompt": "Vytvor hrebeň na káble",
+    "material": "PLA",
+    "colors": [
+      "#207F90"
+    ]
+  },
+  {
+    "id": "soap-deck",
+    "prompt": "Vytvor misnička na mydlo",
+    "material": "PLA",
+    "colors": [
+      "#E29B48"
+    ]
+  },
+  {
+    "id": "funnel",
+    "prompt": "Vytvor lievik na súčiastky",
+    "material": "PLA",
+    "colors": [
+      "#5868A2"
+    ]
+  },
+  {
+    "id": "desk-tray",
+    "prompt": "Vytvor stolový organizér",
+    "material": "PLA",
+    "colors": [
+      "#B76445"
+    ]
+  },
+  {
+    "id": "bit-rack",
+    "prompt": "Vytvor organizér na bity",
+    "material": "PLA",
+    "colors": [
+      "#48967C"
+    ]
+  },
+  {
+    "id": "sd-file",
+    "prompt": "Vytvor stojan na SD karty",
+    "material": "PLA",
+    "colors": [
+      "#207F90"
+    ]
+  },
+  {
+    "id": "phone-rest",
+    "prompt": "Vytvor stojan na telefón",
+    "material": "PLA",
+    "colors": [
+      "#E29B48"
+    ]
+  },
+  {
+    "id": "brush-stand",
+    "prompt": "Vytvor držiak na štetce",
+    "material": "PLA",
+    "colors": [
+      "#5868A2"
+    ]
+  },
+  {
+    "id": "key-rail",
+    "prompt": "Vytvor vešiak na kľúče",
+    "material": "PLA",
+    "colors": [
+      "#B76445"
+    ]
+  },
+  {
+    "id": "coupler",
+    "prompt": "Vytvor spojka hriadeľov",
+    "material": "PETG",
+    "colors": [
+      "#48967C"
+    ]
+  },
+  {
+    "id": "pulley",
+    "prompt": "Vytvor kladka na šnúru",
+    "material": "PETG",
+    "colors": [
+      "#207F90"
+    ]
+  },
+  {
+    "id": "nut-knob",
+    "prompt": "Vytvor hviezdicová matica",
+    "material": "PETG",
+    "colors": [
+      "#E29B48"
+    ]
+  },
+  {
+    "id": "twist-vessel",
+    "prompt": "Vytvor špirálová váza",
+    "material": "PLA",
+    "colors": [
+      "#5868A2"
+    ]
+  },
+  {
+    "id": "leaf-mat",
+    "prompt": "Vytvor listová podložka",
+    "material": "PLA",
+    "colors": [
+      "#B76445"
+    ]
+  },
+  {
+    "id": "star-lantern",
+    "prompt": "Vytvor LED lampáš",
+    "material": "PLA",
+    "colors": [
+      "#48967C"
+    ]
+  },
+  {
+    "id": "owl",
+    "prompt": "Vytvor sovička",
+    "material": "PLA",
+    "colors": [
+      "#207F90"
+    ]
+  },
+  {
+    "id": "whale",
+    "prompt": "Vytvor veľryba",
+    "material": "PLA",
+    "colors": [
+      "#E29B48"
+    ]
+  },
+  {
+    "id": "rabbit",
+    "prompt": "Vytvor sediaci králik",
+    "material": "PLA",
+    "colors": [
+      "#5868A2"
+    ]
+  },
+  {
+    "id": "tin",
+    "prompt": "Vytvor dvojfarebná dóza",
+    "material": "PLA",
+    "colors": [
+      "#B76445",
+      "#F8BA51"
+    ]
+  },
+  {
+    "id": "bobbin",
+    "prompt": "Vytvor cievka na niť",
+    "material": "PLA",
+    "colors": [
+      "#48967C",
+      "#F8BA51"
+    ]
+  },
+  {
+    "id": "flower",
+    "prompt": "Vytvor odznak sedmokráska",
+    "material": "PLA",
+    "colors": [
+      "#207F90",
+      "#F8BA51"
+    ]
+  },
+  {
+    "id": "eyepiece",
+    "prompt": "Vytvor stojan na okuláre",
+    "material": "PLA",
+    "colors": [
+      "#E29B48"
+    ]
+  },
+  {
+    "id": "focus-mask",
+    "prompt": "Vytvor zaostrovacia maska",
+    "material": "PLA",
+    "colors": [
+      "#5868A2"
+    ]
+  },
+  {
+    "id": "dust-cap",
+    "prompt": "Vytvor prachová krytka",
+    "material": "PLA",
+    "colors": [
+      "#B76445"
+    ]
+  },
+  {
+    "id": "cup-liner",
+    "prompt": "Vytvor vložka do držiaka nápojov",
+    "material": "PETG",
+    "colors": [
+      "#48967C"
+    ]
+  },
+  {
+    "id": "ticket-clip",
+    "prompt": "Vytvor spona na parkovací lístok",
+    "material": "PETG",
+    "colors": [
+      "#207F90"
+    ]
+  },
+  {
+    "id": "headrest-hook",
+    "prompt": "Vytvor háčik za opierku",
+    "material": "PETG",
+    "colors": [
+      "#E29B48"
+    ]
+  },
+  {
+    "id": "flange",
+    "prompt": "Vytvor montážna príruba",
+    "material": "PLA",
+    "colors": [
+      "#5868A2"
+    ]
+  },
+  {
+    "id": "gusset",
+    "prompt": "Vytvor rohová konzola",
+    "material": "PLA",
+    "colors": [
+      "#B76445"
+    ]
+  },
+  {
+    "id": "radius-gauge",
+    "prompt": "Vytvor šablóna polomerov",
+    "material": "PLA",
+    "colors": [
+      "#48967C"
+    ]
+  }
+]

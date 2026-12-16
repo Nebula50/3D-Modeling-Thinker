@@ -1,0 +1,4 @@
+Added marketplace `nebula50` from /workspace/repo.
+Installed marketplace root: /workspace/repo
+Added plugin `3d-modeling-thinker` from marketplace `nebula50`.
+Installed plugin root: /workspace/scratch/publish/clean-codex/plugins/cache/nebula50/3d-modeling-thinker/0.22.0

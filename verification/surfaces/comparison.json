@@ -1,0 +1,77 @@
+{
+  "legacy": {
+    "triangles": 23096,
+    "size_bytes": 262110,
+    "rings": [
+      {
+        "segments": 140,
+        "max_turn_degrees": 2.571428571436869,
+        "max_chord_error_mm": 0.0019650262737620494
+      },
+      {
+        "segments": 140,
+        "max_turn_degrees": 2.571428571436869,
+        "max_chord_error_mm": 0.0019650262737620494
+      },
+      {
+        "segments": 140,
+        "max_turn_degrees": 2.5714285714370106,
+        "max_chord_error_mm": 0.0019650262737629376
+      }
+    ],
+    "corner": {
+      "samples": 872,
+      "max_sampled_mm": 0.04225034526285816
+    }
+  },
+  "fine": {
+    "triangles": 62538,
+    "size_bytes": 820477,
+    "rings": [
+      {
+        "segments": 331,
+        "max_turn_degrees": 1.0876132930731928,
+        "max_chord_error_mm": 0.00035154701071693495
+      },
+      {
+        "segments": 331,
+        "max_turn_degrees": 1.0876132930731928,
+        "max_chord_error_mm": 0.00035154701071693495
+      },
+      {
+        "segments": 331,
+        "max_turn_degrees": 1.0876132930731928,
+        "max_chord_error_mm": 0.00035154701071693495
+      }
+    ],
+    "corner": {
+      "samples": 4824,
+      "max_sampled_mm": 0.0026478737031488744
+    }
+  },
+  "macro": {
+    "triangles": 116202,
+    "size_bytes": 1571909,
+    "rings": [
+      {
+        "segments": 547,
+        "max_turn_degrees": 0.658135283400698,
+        "max_chord_error_mm": 0.0001287261590086075
+      },
+      {
+        "segments": 547,
+        "max_turn_degrees": 0.658135283400698,
+        "max_chord_error_mm": 0.0001287261590086075
+      },
+      {
+        "segments": 547,
+        "max_turn_degrees": 0.6581352833995904,
+        "max_chord_error_mm": 0.00012872615900683115
+      }
+    ],
+    "corner": {
+      "samples": 15232,
+      "max_sampled_mm": 0.0010476459550145209
+    }
+  }
+}

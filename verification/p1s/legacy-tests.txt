@@ -1,0 +1,43 @@
+........................................................................ [ 68%]
+...............F.................                                        [100%]
+=================================== FAILURES ===================================
+____________________ GeometryTests.test_joinery_and_bed_fit ____________________
+
+self = <test_recon3d.GeometryTests testMethod=test_joinery_and_bed_fit>
+
+    @unittest.skipUnless(util.optional("manifold3d") is not None, "optional manifold3d")
+    def test_joinery_and_bed_fit(self):
+        split = split_for_bed(box(), [11, 21, 21])
+        self.assertEqual(len(split), 2)
+        self.assertAlmostEqual(sum(i.quality()["signed_volume"] for i in split.values()), 8000)
+>       joint = split_with_dowels(box(), "x", 10, [[5, 10], [15, 10]])
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/test_recon3d.py:236:
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+scripts/recon3d/joinery.py:128: in split_with_dowels
+    guard = cylinder(socket + wall_mm, depth_mm + wall_mm)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+radius_mm = 3.0, half_length_mm = 4.8
+
+    def cylinder(radius_mm, half_length_mm):
+>       return mfd.Manifold.cylinder(2 * half_length_mm, radius_mm,
+                                     circular_segments=80, center=True).rotate(orientation).translate(center)
+E       TypeError: cylinder(): incompatible function arguments. The following argument types are supported:
+E           1. cylinder(height: float, radius_low: float, radius_high: float = -1.0, quality: manifold3d.CircularQuality | int | None = None, center: bool = False) -> manifold3d.Manifold
+E
+E       Invoked with types: float, float, kwargs = { circular_segments: int, center: bool }
+
+scripts/recon3d/joinery.py:126: TypeError
+=============================== warnings summary ===============================
+../../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+1 failed, 104 passed, 1 warning in 57.55s

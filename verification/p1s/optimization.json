@@ -1,0 +1,132 @@
+{
+  "star-lantern": {
+    "before": {
+      "status": "sliced",
+      "seconds": 4455.43115234375,
+      "imported_mm": [
+        57.0,
+        57.0,
+        54.0
+      ],
+      "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+      "warnings": "",
+      "triangles": 26950,
+      "slicer": "BambuStudio 02.09.02.65",
+      "layers": 337,
+      "grams": 34.29,
+      "support_g": 4.87877247205619,
+      "height_limit_mm": 250.0,
+      "features": [
+        "Bottom surface",
+        "Bridge",
+        "Custom",
+        "Floating vertical shell",
+        "Gap infill",
+        "Inner wall",
+        "Internal solid infill",
+        "Outer wall",
+        "Overhang wall",
+        "Sparse infill",
+        "Support",
+        "Support interface",
+        "Top surface"
+      ]
+    },
+    "after": {
+      "status": "sliced",
+      "seconds": 2948.16796875,
+      "imported_mm": [
+        57.0,
+        57.0,
+        54.0
+      ],
+      "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+      "warnings": "",
+      "triangles": 26950,
+      "slicer": "BambuStudio 02.09.02.65",
+      "layers": 337,
+      "grams": 29.46,
+      "support_g": 0.0,
+      "height_limit_mm": 250.0,
+      "features": [
+        "Bottom surface",
+        "Bridge",
+        "Custom",
+        "Floating vertical shell",
+        "Gap infill",
+        "Inner wall",
+        "Internal solid infill",
+        "Outer wall",
+        "Overhang wall",
+        "Sparse infill",
+        "Top surface"
+      ]
+    }
+  },
+  "brush-stand": {
+    "before": {
+      "status": "sliced",
+      "seconds": 5368.21630859375,
+      "imported_mm": [
+        86.0,
+        32.0,
+        64.0
+      ],
+      "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+      "warnings": "",
+      "triangles": 5136,
+      "slicer": "BambuStudio 02.09.02.65",
+      "layers": 400,
+      "grams": 33.49,
+      "support_g": 6.902485607875149,
+      "height_limit_mm": 250.0,
+      "features": [
+        "Bottom surface",
+        "Bridge",
+        "Custom",
+        "Floating vertical shell",
+        "Gap infill",
+        "Inner wall",
+        "Internal solid infill",
+        "Outer wall",
+        "Overhang wall",
+        "Sparse infill",
+        "Support",
+        "Support interface",
+        "Top surface"
+      ]
+    },
+    "after": {
+      "status": "sliced",
+      "seconds": 3743.7919921875,
+      "imported_mm": [
+        64.0,
+        86.0,
+        27.0
+      ],
+      "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+      "warnings": "",
+      "triangles": 5144,
+      "slicer": "BambuStudio 02.09.02.65",
+      "layers": 168,
+      "grams": 27.9,
+      "support_g": 1.8544834123622673,
+      "height_limit_mm": 250.0,
+      "features": [
+        "Bottom surface",
+        "Bridge",
+        "Custom",
+        "Floating vertical shell",
+        "Gap infill",
+        "Inner wall",
+        "Internal solid infill",
+        "Outer wall",
+        "Overhang wall",
+        "Sparse infill",
+        "Support",
+        "Support interface",
+        "Top surface"
+      ]
+    }
+  }
+}

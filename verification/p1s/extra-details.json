@@ -1,0 +1,606 @@
+{
+  "views": {
+    "status": "review",
+    "slicing": {
+      "status": "sliced",
+      "details": [
+        {
+          "status": "sliced",
+          "seconds": 1227.4620361328125,
+          "imported_mm": [
+            32.0,
+            24.0,
+            20.0
+          ],
+          "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+          "warnings": "",
+          "triangles": 28848,
+          "slicer": "BambuStudio 02.09.02.65",
+          "layers": 125,
+          "grams": 5.91,
+          "support_g": 0.0,
+          "height_limit_mm": 250.0,
+          "features": [
+            "Bottom surface",
+            "Bridge",
+            "Custom",
+            "Floating vertical shell",
+            "Gap infill",
+            "Inner wall",
+            "Internal solid infill",
+            "Outer wall",
+            "Overhang wall",
+            "Sparse infill",
+            "Top surface"
+          ]
+        }
+      ],
+      "plate_count": 1,
+      "seconds": 1227.4620361328125,
+      "grams": 5.91,
+      "support_g": 0.0,
+      "layers": 125
+    },
+    "assembled_mm": [
+      32.0,
+      24.0,
+      19.999999999999996
+    ],
+    "joint": null,
+    "score": {
+      "geometry": 25,
+      "printability": 24.63,
+      "visual": 18.98,
+      "originality": 4.95,
+      "efficiency": 15.0,
+      "total": 88.56,
+      "nearest_distance": 0.09902376495621061,
+      "legal_originality_verified": false
+    },
+    "source": {
+      "design": "views",
+      "parameters": {
+        "bounds_mm": [
+          [
+            -20,
+            -20,
+            -20
+          ],
+          [
+            20,
+            20,
+            20
+          ]
+        ],
+        "resolution": 44
+      },
+      "method": "RECON3D visual hull / TSDF",
+      "segmentation": [
+        {
+          "method": "provided"
+        },
+        {
+          "method": "provided"
+        },
+        {
+          "method": "provided"
+        }
+      ],
+      "ai": false,
+      "volume": {
+        "grid_shape": [
+          44,
+          44,
+          44
+        ],
+        "grid_spacing_scene_units": [
+          0.9302325581395365,
+          0.9302325581395365,
+          0.9302325581395365
+        ],
+        "bounds_clipped_samples": 0,
+        "tsdf_truncation": 2.7906976744186096,
+        "silhouette_views": 3
+      }
+    }
+  },
+  "cad": {
+    "status": "review",
+    "slicing": {
+      "status": "sliced",
+      "details": [
+        {
+          "status": "sliced",
+          "seconds": 996.447509765625,
+          "imported_mm": [
+            38.0,
+            24.0,
+            14.0
+          ],
+          "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+          "warnings": "",
+          "triangles": 2260,
+          "slicer": "BambuStudio 02.09.02.65",
+          "layers": 87,
+          "grams": 4.19,
+          "support_g": 0.0,
+          "height_limit_mm": 250.0,
+          "features": [
+            "Bottom surface",
+            "Bridge",
+            "Custom",
+            "Floating vertical shell",
+            "Gap infill",
+            "Inner wall",
+            "Internal solid infill",
+            "Outer wall",
+            "Sparse infill",
+            "Top surface"
+          ]
+        }
+      ],
+      "plate_count": 1,
+      "seconds": 996.447509765625,
+      "grams": 4.19,
+      "support_g": 0.0,
+      "layers": 87
+    },
+    "assembled_mm": [
+      38.0,
+      24.0,
+      14.0
+    ],
+    "joint": null,
+    "score": {
+      "geometry": 25,
+      "printability": 25.0,
+      "visual": 18.8,
+      "originality": 15,
+      "efficiency": 15.0,
+      "total": 98.8,
+      "nearest_distance": 1.0,
+      "legal_originality_verified": false
+    },
+    "source": {
+      "design": "cad",
+      "parameters": {},
+      "cad": {
+        "name": "finished",
+        "solids": 1,
+        "volume_mm3": 5856.605196306446,
+        "bounds_mm": [
+          38.0,
+          24.0,
+          14.0
+        ],
+        "min_corner_mm": [
+          -19.0,
+          -12.0,
+          0.0
+        ],
+        "max_corner_mm": [
+          19.0,
+          12.0,
+          14.0
+        ]
+      }
+    }
+  },
+  "drawing": {
+    "status": "review",
+    "slicing": {
+      "status": "sliced",
+      "details": [
+        {
+          "status": "sliced",
+          "seconds": 1182.517578125,
+          "imported_mm": [
+            68.0,
+            35.874016,
+            5.0
+          ],
+          "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+          "warnings": "",
+          "triangles": 320,
+          "slicer": "BambuStudio 02.09.02.65",
+          "layers": 31,
+          "grams": 7.43,
+          "support_g": 0.0,
+          "height_limit_mm": 250.0,
+          "features": [
+            "Bottom surface",
+            "Bridge",
+            "Custom",
+            "Floating vertical shell",
+            "Gap infill",
+            "Inner wall",
+            "Internal solid infill",
+            "Outer wall",
+            "Sparse infill",
+            "Top surface"
+          ]
+        }
+      ],
+      "plate_count": 1,
+      "seconds": 1182.517578125,
+      "grams": 7.43,
+      "support_g": 0.0,
+      "layers": 31
+    },
+    "assembled_mm": [
+      68.0,
+      35.87401574803151,
+      5.0
+    ],
+    "joint": null,
+    "score": {
+      "geometry": 25,
+      "printability": 25.0,
+      "visual": 17.67,
+      "originality": 15,
+      "efficiency": 13.15,
+      "total": 95.82,
+      "nearest_distance": 1.0,
+      "legal_originality_verified": false
+    },
+    "source": {
+      "design": "drawing",
+      "parameters": {
+        "width_mm": 68,
+        "height_mm": 5
+      },
+      "method": "raster extrusion",
+      "mm_per_pixel": 0.1784776902887139,
+      "holes": 3
+    }
+  },
+  "coffee": {
+    "status": "review",
+    "slicing": {
+      "status": "sliced",
+      "details": [
+        {
+          "status": "sliced",
+          "seconds": 1605.6715087890625,
+          "imported_mm": [
+            78.0,
+            52.0,
+            8.989833
+          ],
+          "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+          "warnings": "",
+          "triangles": 28598,
+          "slicer": "BambuStudio 02.09.02.65",
+          "layers": 56,
+          "grams": 11.19,
+          "support_g": 0.0,
+          "height_limit_mm": 250.0,
+          "features": [
+            "Bottom surface",
+            "Bridge",
+            "Custom",
+            "Floating vertical shell",
+            "Gap infill",
+            "Inner wall",
+            "Internal solid infill",
+            "Outer wall",
+            "Sparse infill",
+            "Top surface"
+          ]
+        }
+      ],
+      "plate_count": 1,
+      "seconds": 1605.6715087890625,
+      "grams": 11.19,
+      "support_g": 0.0,
+      "layers": 56
+    },
+    "assembled_mm": [
+      78.0,
+      52.0,
+      8.989833046672993
+    ],
+    "joint": null,
+    "score": {
+      "geometry": 25,
+      "printability": 25.0,
+      "visual": 16.65,
+      "originality": 15,
+      "efficiency": 12.91,
+      "total": 94.56,
+      "nearest_distance": 0.5042696242866822,
+      "legal_originality_verified": false
+    },
+    "source": {
+      "design": "photo",
+      "parameters": {
+        "box": [
+          125,
+          18,
+          425,
+          318
+        ],
+        "depth_model": "../models/depth-anything-v2-small.onnx",
+        "mode": "relief",
+        "width_mm": 78,
+        "fill_holes": true
+      },
+      "method": "relative depth relief",
+      "model": "depth-anything-v2-small.onnx",
+      "depth_provider": "CPUExecutionProvider",
+      "ai": true,
+      "depth_is_metric": false,
+      "backing_mm": 2,
+      "segmentation": {
+        "method": "SAM2.1 Tiny",
+        "provider": "CPUExecutionProvider",
+        "metrics": [
+          {
+            "id": 1,
+            "name": "foreground",
+            "mask_pixels": 38374,
+            "predicted_mask_iou": 0.9126409292221069,
+            "object_presence_logit": 20.256134033203125,
+            "label_pixels_after_overlap_resolution": 38374
+          }
+        ],
+        "holes_filled": true
+      }
+    }
+  },
+  "split": {
+    "status": "review",
+    "slicing": {
+      "status": "sliced",
+      "details": [
+        {
+          "status": "sliced",
+          "seconds": 1324.291259765625,
+          "imported_mm": [
+            52.5,
+            30.0,
+            17.0
+          ],
+          "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+          "warnings": "",
+          "triangles": 660,
+          "slicer": "BambuStudio 02.09.02.65",
+          "layers": 106,
+          "grams": 11.96,
+          "support_g": 0.0,
+          "height_limit_mm": 250.0,
+          "features": [
+            "Bottom surface",
+            "Bridge",
+            "Custom",
+            "Floating vertical shell",
+            "Gap infill",
+            "Inner wall",
+            "Internal solid infill",
+            "Outer wall",
+            "Overhang wall",
+            "Sparse infill",
+            "Top surface"
+          ]
+        },
+        {
+          "status": "sliced",
+          "seconds": 1330.9093017578125,
+          "imported_mm": [
+            52.5,
+            30.0,
+            17.0
+          ],
+          "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+          "warnings": "",
+          "triangles": 660,
+          "slicer": "BambuStudio 02.09.02.65",
+          "layers": 106,
+          "grams": 11.96,
+          "support_g": 0.0,
+          "height_limit_mm": 250.0,
+          "features": [
+            "Bottom surface",
+            "Bridge",
+            "Custom",
+            "Floating vertical shell",
+            "Gap infill",
+            "Inner wall",
+            "Internal solid infill",
+            "Outer wall",
+            "Overhang wall",
+            "Sparse infill",
+            "Top surface"
+          ]
+        },
+        {
+          "status": "sliced",
+          "seconds": 507.85015869140625,
+          "imported_mm": [
+            4.0,
+            4.0,
+            9.5
+          ],
+          "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+          "warnings": "",
+          "triangles": 316,
+          "slicer": "BambuStudio 02.09.02.65",
+          "layers": 59,
+          "grams": 0.24,
+          "support_g": 0.0,
+          "height_limit_mm": 250.0,
+          "features": [
+            "Bottom surface",
+            "Custom",
+            "Gap infill",
+            "Inner wall",
+            "Internal solid infill",
+            "Outer wall",
+            "Top surface"
+          ]
+        },
+        {
+          "status": "sliced",
+          "seconds": 507.85015869140625,
+          "imported_mm": [
+            4.0,
+            4.0,
+            9.5
+          ],
+          "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+          "warnings": "",
+          "triangles": 316,
+          "slicer": "BambuStudio 02.09.02.65",
+          "layers": 59,
+          "grams": 0.24,
+          "support_g": 0.0,
+          "height_limit_mm": 250.0,
+          "features": [
+            "Bottom surface",
+            "Custom",
+            "Gap infill",
+            "Inner wall",
+            "Internal solid infill",
+            "Outer wall",
+            "Top surface"
+          ]
+        }
+      ],
+      "plate_count": 4,
+      "seconds": 3670.90087890625,
+      "grams": 24.400000000000002,
+      "support_g": 0.0,
+      "layers": 330
+    },
+    "assembled_mm": [
+      105.0,
+      30.0,
+      17.0
+    ],
+    "joint": {
+      "type": "dowels",
+      "axis": 0,
+      "centers_mm": [
+        [
+          -7.5,
+          0.0
+        ],
+        [
+          7.5,
+          0.0
+        ]
+      ],
+      "plane_mm": 0.0,
+      "radius_mm": 2,
+      "radial_clearance_mm": 0.25,
+      "depth_mm": 5,
+      "axial_clearance_mm": 0.25,
+      "min_radial_mm": 0.24999999999997913,
+      "max_radial_mm": 0.2500000000000233,
+      "samples": 320,
+      "interference_check": "Manifold pin intersections at split",
+      "color_reimport": {
+        "target_mm": 0.001,
+        "input": "binary STL",
+        "parts": {
+          "seam-negative": {
+            "max_vertex_shift_mm": 1.066240299940009e-06,
+            "max_extent_error_mm": 0.0
+          },
+          "seam-positive": {
+            "max_vertex_shift_mm": 1.066240299940009e-06,
+            "max_extent_error_mm": 0.0
+          },
+          "dowel-01": {
+            "max_vertex_shift_mm": 1.066240299940009e-06,
+            "max_extent_error_mm": 0.0
+          },
+          "dowel-02": {
+            "max_vertex_shift_mm": 1.066240299940009e-06,
+            "max_extent_error_mm": 0.0
+          }
+        }
+      }
+    },
+    "score": {
+      "geometry": 25,
+      "printability": 24.88,
+      "visual": 19.04,
+      "originality": 15,
+      "efficiency": 15.0,
+      "total": 98.92,
+      "nearest_distance": 1.0,
+      "legal_originality_verified": false
+    },
+    "source": {
+      "design": "mesh",
+      "parameters": {}
+    }
+  },
+  "dxf": {
+    "status": "review",
+    "slicing": {
+      "status": "sliced",
+      "details": [
+        {
+          "status": "sliced",
+          "seconds": 821.9660034179688,
+          "imported_mm": [
+            36.0,
+            36.0,
+            5.0
+          ],
+          "profile_sha256": "345e8ba3fffcd7bb484acfb7ed44f81707ea0f9291079d0163940613de6dc52b",
+          "warnings": "",
+          "triangles": 3376,
+          "slicer": "BambuStudio 02.09.02.65",
+          "layers": 31,
+          "grams": 3.6,
+          "support_g": 0.0,
+          "height_limit_mm": 250.0,
+          "features": [
+            "Bottom surface",
+            "Bridge",
+            "Custom",
+            "Floating vertical shell",
+            "Gap infill",
+            "Inner wall",
+            "Internal solid infill",
+            "Outer wall",
+            "Sparse infill",
+            "Top surface"
+          ]
+        }
+      ],
+      "plate_count": 1,
+      "seconds": 821.9660034179688,
+      "grams": 3.6,
+      "support_g": 0.0,
+      "layers": 31
+    },
+    "assembled_mm": [
+      36.0,
+      36.0,
+      5.0
+    ],
+    "joint": null,
+    "score": {
+      "geometry": 25,
+      "printability": 25.0,
+      "visual": 19.14,
+      "originality": 15,
+      "efficiency": 14.01,
+      "total": 98.15,
+      "nearest_distance": 1.0,
+      "legal_originality_verified": false
+    },
+    "source": {
+      "design": "drawing",
+      "parameters": {
+        "height_mm": 5
+      },
+      "method": "DXF extrusion",
+      "units": "mm"
+    }
+  }
+}
